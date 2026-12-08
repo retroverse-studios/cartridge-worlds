@@ -1,0 +1,124 @@
+{
+  "slug": "one-driver",
+  "title": "One Driver",
+  "domain": "one-driver.retroverse.studio",
+  "accent": "#f2c230",
+  "accent2": "#d63a2f",
+  "span": "1977 to 1983",
+  "players": "1",
+  "time": "About an hour",
+  "cover": "drive-cover",
+  "aerial": "aerial-drive",
+  "map": [52, 22],
+  "cover_alt": "A painting: a racing driver in a white suit and helmet sits in a red race car at dawn, other cars on the track behind",
+  "description": "Six Atari 2600 cartridges, played in order, make one racing career, from a five-second drag strip to the long drive home. An unofficial Cartridge World.",
+  "shelf_line": "A whole racing career, from the drag strip to the drive home.",
+  "tagline": "A whole career in six cartridges. The last one is the drive home.",
+  "premise_title": "Car number 9",
+  "premise": [
+    "Every racing career starts small. This one starts on a desert drag strip with a car that goes in a straight line for about six seconds, if the engine holds. It goes on to the town's main street, the big oval, the European circuits and a race that lasts for days.",
+    "Six cartridges from 1977 to 1983 follow one driver through all of it. The carts use four different kinds of controller between them, and that is part of the story too. A career is a long time, and the cars change.",
+    "The last chapter is not a race. It is Night Driver: one car, a dark road and the white posts going past in the headlights. There is no finish line, because the drive home ends when you decide you are home."
+  ],
+  "thread": "<p><b>The number 9.</b> The driver paints a 9 on every car, from the dragster to the family sedan in the last chapter. Nobody knows why, and the driver has never said.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one career, and how each race goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The strip",
+      "cart": "Dragster",
+      "link": "https://en.wikipedia.org/wiki/Dragster_(video_game)",
+      "designer": "David Crane",
+      "publisher": "Activision",
+      "year": 1980,
+      "controller": "Joystick",
+      "setup": "Game 1, one player against the clock. The difficulty switches do nothing here.",
+      "art": "drive-1",
+      "alt": "A painting: a dragster launches from the start line in a burst of flame and tyre smoke",
+      "blurb": "A kid with a borrowed engine and a quarter mile of desert. Shift too late and the engine blows. Shift too early and you lose. It is over in seconds, and it decides everything that follows."
+    },
+    {
+      "subtitle": "Main street",
+      "cart": "Street Racer",
+      "link": "https://en.wikipedia.org/wiki/Street_Racer_(1977_video_game)",
+      "designer": "Larry Kaplan",
+      "publisher": "Atari",
+      "year": 1977,
+      "controller": "Paddles",
+      "setup": "Game 1, one player. Left difficulty switch set by the strip hand-off.",
+      "art": "drive-2",
+      "alt": "A painting: cars race side by side at night down a small-town main street lit by neon signs",
+      "blurb": "Word gets around town. Friday nights the driver races the main street, weaving through traffic that never gets out of the way. It isn't legal, and it's where the 9 first gets painted on."
+    },
+    {
+      "subtitle": "The oval",
+      "cart": "Indy 500",
+      "link": "https://en.wikipedia.org/wiki/Indy_500_(1977_video_game)",
+      "designer": "Carla Meninsky and Ed Riddle",
+      "publisher": "Atari",
+      "year": 1977,
+      "controller": "Driving controller",
+      "setup": "Game 2, the one-player time trial on the race car track. Left difficulty switch set by the main street hand-off.",
+      "art": "drive-3",
+      "alt": "A painting: open-wheel race cars sweep through the banked turn of a packed oval speedway",
+      "blurb": "A team owner saw the street races and offers a test. Sixty seconds on the big oval, as many laps as the car will give. This is the first chapter with a real steering wheel, and the controller change marks the move up."
+    },
+    {
+      "subtitle": "The circuit",
+      "cart": "Grand Prix",
+      "link": "https://en.wikipedia.org/wiki/Grand_Prix_(video_game)",
+      "designer": "David Crane",
+      "publisher": "Activision",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "The course is set by the oval hand-off: game 1 (Watkins Glen) or game 3 (Le Mans).",
+      "art": "drive-4",
+      "alt": "A painting: a red race car takes a dusty corner on a country road course lined with pine trees",
+      "blurb": "The team goes abroad. Road courses with bridges, oil slicks and other cars that never seem to be racing anyone. This is the high point of the career, and it feels like it."
+    },
+    {
+      "subtitle": "The long race",
+      "cart": "Enduro",
+      "link": "https://en.wikipedia.org/wiki/Enduro_(video_game)",
+      "designer": "Larry Miller",
+      "publisher": "Activision",
+      "year": 1983,
+      "controller": "Joystick",
+      "setup": "No game numbers or switches to set. The circuit hand-off sets your target.",
+      "art": "drive-5",
+      "alt": "A painting: race cars with glowing lights drive through fog and snow on a mountain road",
+      "blurb": "The last contract is an endurance race that runs day and night through snow and fog, and the field never thins out. Pass enough cars before dawn or you are out. This is where the career ends, one way or another."
+    },
+    {
+      "subtitle": "The drive home",
+      "cart": "Night Driver",
+      "link": "https://en.wikipedia.org/wiki/Night_Driver_(video_game)",
+      "designer": "Rob Fulop",
+      "publisher": "Atari",
+      "year": 1980,
+      "controller": "Paddle",
+      "setup": "An untimed game, 5 to 7, set by the long race hand-off. Right difficulty switch also set there.",
+      "art": "drive-6",
+      "alt": "A painting: a lone car drives a dark country road at night, its headlights picking out white posts at the roadside",
+      "blurb": "No crowd and no team. Just the driver, an ordinary car with a 9 on the door, and a dark road home. All you can see is the posts. Drive as long as you like.",
+      "note": "Night Driver shows almost nothing but roadside posts, because that was all the hardware could draw at speed. Here it is the most honest picture of driving home tired."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the career yourself. Each result sets a switch, a game number or a target in the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {"from": "Dragster", "to": "Street Racer", "text": "Under 6.5 seconds on the strip and the town treats you like a driver: left switch on B, so a crash only costs you time. Slower, or a blown engine, and they treat you like a show-off: left switch on A, so every crash costs a point."},
+    {"from": "Street Racer", "to": "Indy 500", "text": "Finish main street with 20 points or more and the team trusts you with full power: left switch on A, faster and harder to hold. Fewer than 20, left switch on B."},
+    {"from": "Indy 500", "to": "Grand Prix", "text": "Five laps or more in the sixty seconds earns the big race: Grand Prix game 3, Le Mans, with two bridges. Fewer than five, game 1, Watkins Glen."},
+    {"from": "Grand Prix", "to": "Enduro", "text": "Enduro has nothing to set, so the hand-off is a target. If you raced Le Mans, you need to last two full days to call the career a success. If you raced Watkins Glen, one day is enough."},
+    {"from": "Enduro", "to": "Night Driver", "text": "One day or less on the long race: game 5, the easy road, right switch on B. A tired driver goes slow. Two or three days: game 6. Four days or more: game 7, the hard road, right switch on A."}
+  ],
+  "passport": {
+    "stamp": "Licence",
+    "title": "Driver number 9",
+    "line": "One career, six cars. Fill it in as you go, or print it and keep it in the glovebox.",
+    "prompts": ["Best time on the strip", "Points on main street", "Laps in sixty seconds", "Course and finishing time", "Days lasted", "How far you drove home"]
+  },
+  "play_notes": [
+    "This world uses four kinds of controller: a joystick, a pair of paddles, the driving controller for Indy 500 and a single paddle for Night Driver. The driving controller looks like a paddle but spins all the way round, and Indy 500 needs it.",
+    "The times, points and laps in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
+  ]
+}

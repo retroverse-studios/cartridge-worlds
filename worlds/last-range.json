@@ -1,0 +1,114 @@
+{
+  "slug": "last-range",
+  "title": "The Last Range",
+  "domain": "last-range.retroverse.studio",
+  "hold": "Waiting for the homebrew authors' OK",
+  "accent": "#e8833a",
+  "accent2": "#b23a2a",
+  "span": "1978 to 2024",
+  "players": "1–2",
+  "time": "About an hour",
+  "cover": "range-cover",
+  "aerial": "aerial-range",
+  "map": [22, 33],
+  "map_size": 500,
+  "cover_alt": "A painting: a lone rider at the edge of a red mesa at sunset, a railroad and a small train far below",
+  "description": "Five Atari 2600 cartridges, played in order, tell the closing of the frontier: a cattle drive, a town, a gold train, a duel, and the same land from a biplane a generation later. An unofficial Cartridge World.",
+  "shelf_line": "The closing of the frontier, from cattle drive to air show.",
+  "tagline": "A cattle drive, a town, a gold train and a duel. Then, a generation later, a biplane over the farms.",
+  "premise_title": "The watch goes to whoever is left",
+  "premise": [
+    "This is the story of one stretch of country over about fifty years. It begins with a herd of cattle and nobody's fences. It ends with barns, windmills and a pilot doing stunts over the fields where the open range used to be.",
+    "Four of the five cartridges are about the West as people liked to imagine it: the drive, the town, the gold and the gunfight. The fifth is Barnstorming, a 1920s farm-country game. It doesn't belong, and that is the ending. By the time anyone can fly over this land, the West has become a travelling show.",
+    "Two of the chapters were made by people still making 2600 games today. One of them was started at Activision in 1983 and finished forty years later. That fits a story about what lasts."
+  ],
+  "thread": "<p><b>The silver watch.</b> A drover buys it with the pay from chapter 1. It changes hands in town, rides on the gold train, is the stake in the duel, and is still ticking in the pilot's pocket in the last chapter.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they tell one story, and a result in each sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The drive",
+      "cart": "Stampede",
+      "link": "https://en.wikipedia.org/wiki/Stampede_(video_game)",
+      "designer": "Bob Whitehead",
+      "publisher": "Activision",
+      "year": 1981,
+      "controller": "Joystick",
+      "setup": "Game 1 (Sidekick). Left difficulty switch on B, the long rope.",
+      "art": "range-1",
+      "alt": "A painting: cowboys on horseback drive a herd of longhorn cattle across a golden prairie",
+      "blurb": "Honest work. The herd has to go north and it does not want to. Rope the strays and keep the line moving. Lose too many and the drive is over. The pay at the end buys a silver watch."
+    },
+    {
+      "subtitle": "The town",
+      "cart": "Outlaw",
+      "link": "https://en.wikipedia.org/wiki/Outlaw_(1978_video_game)",
+      "designer": "David Crane",
+      "publisher": "Atari",
+      "year": 1978,
+      "controller": "Joystick",
+      "setup": "Two players: game 1. One player: game 13, target practice behind the livery stable. Difficulty switch set by the drive hand-off.",
+      "art": "range-2",
+      "alt": "A painting: the dusty main street of a frontier town at noon, a cowboy riding in past the saloon",
+      "blurb": "The drive ends in a cattle town with a bank, a saloon and one wide street. The pay arrives and so does trouble. Someone says the wrong thing at noon. Nobody dies in this chapter, but the town will remember who won."
+    },
+    {
+      "subtitle": "The gold train",
+      "cart": "Casey's Gold",
+      "link": "https://dankitchengames.com",
+      "designer": "Dan Kitchen",
+      "publisher": "Audacity Games",
+      "year": 2024,
+      "controller": "Joystick",
+      "setup": "The first three levels only. The town hand-off says who plays.",
+      "art": "range-3",
+      "alt": "A painting: a steam locomotive and a gold car cross a tall wooden trestle over a moonlit canyon",
+      "blurb": "The town's money rides east by rail, and somebody has been in the Gold Car. This is the tall tale in the middle of the story, the one the town tells in the saloon, with ghosts and desert critters on the train. Get the gold back where it belongs.",
+      "note": "Casey's Gold started at Activision in 1983 as a sequel called Keystone Kannonball and was shelved after the crash. Dan Kitchen found the prototype in 2018 and finished it, and Audacity Games released it in 2024. It is a much larger game than the carts around it, so this chapter asks for just the first three levels."
+    },
+    {
+      "subtitle": "The reckoning",
+      "cart": "Gunfight",
+      "link": "https://www.qotile.net/xype/gunfight.html",
+      "designer": "Manuel Rotschkar",
+      "publisher": "XYPE",
+      "year": 2001,
+      "controller": "Two joysticks",
+      "setup": "The Standard Duel, first to seven. For one player, set the right difficulty switch to B and the computer takes the other side.",
+      "art": "range-4",
+      "alt": "A painting: two gunslingers walk out into the desert at sunset between tall saguaro cactus",
+      "blurb": "Years later, the two from the town meet again, out past the edge of the town. The silver watch is the stake. Outlaw was the quarrel as it happened. This is the duel as everyone retells it: bigger, louder, and settled for good."
+    },
+    {
+      "subtitle": "Epilogue: the flyover",
+      "cart": "Barnstorming",
+      "link": "https://en.wikipedia.org/wiki/Barnstorming_(video_game)",
+      "designer": "Steve Cartwright",
+      "publisher": "Activision",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 1 (Hedge Hopper, ten barns). Difficulty switches on B.",
+      "art": "range-5",
+      "alt": "A painting: red biplanes fly low over farmland with red barns and white windmills on a summer afternoon",
+      "blurb": "A generation on, the duellist's grandchild flies a biplane through the barns where the range used to be. The cattle trail is a county road now. The watch is in the pilot's pocket. Fly through every barn and land before the sun goes.",
+      "note": "Barnstorming is set in the 1920s and has nothing to do with the West. That is why it ends this story."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the story yourself. Each result sets a switch or decides who plays the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {"from": "Stampede", "to": "Outlaw", "text": "Under 2,000 points on the drive and you rode into town broke and in a temper: your Outlaw switch goes on A, and your bullets vanish if you are shot first. Over 2,000, leave it on B."},
+    {"from": "Outlaw", "to": "Casey's Gold", "text": "With two players, whoever lost in town takes the conductor's job and plays the train. Alone, you play it either way, and if you scored under 5 at target practice, you ride the train with no pay at all."},
+    {"from": "Casey's Gold", "to": "Gunfight", "text": "Recover the gold in all three levels and you choose your side of the duel. Fail and the other player chooses. Alone, a clean run earns slow bullets in the duel: left switch on A."},
+    {"from": "Gunfight", "to": "Barnstorming", "text": "The winner keeps the watch and passes it down. The pilot is the winner's grandchild, so the player who lost the duel takes the stick."}
+  ],
+  "passport": {
+    "stamp": "Trail ledger",
+    "title": "The silver watch",
+    "line": "Fifty years, five owners. Fill it in as you go, or print it and keep it with the carts.",
+    "prompts": ["Points on the drive", "Who won in town, or the target score", "Levels where the gold got home", "Who won the duel, and the score", "Time to fly the barns"]
+  },
+  "play_notes": [
+    "Two of the chapters are modern releases sold by their makers. Casey's Gold comes from Audacity Games. Gunfight was a 2001 cartridge from XYPE, sold through AtariAge. Follow the links to their makers' pages.",
+    "The Gunfight switch settings come from reading the game's published source code and haven't been checked on a cartridge. The thresholds in the hand-offs are a first draft too. If one feels unfair, change it and write your rule in the passport."
+  ],
+  "made_extra": "<p>Casey's Gold and Gunfight belong to living authors. Both are credited by name here and linked to their own pages, and this page goes public only once they have agreed.</p>"
+}

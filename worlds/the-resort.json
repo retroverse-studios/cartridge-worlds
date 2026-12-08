@@ -1,0 +1,110 @@
+{
+  "slug": "the-resort",
+  "title": "The Resort",
+  "domain": "the-resort.retroverse.studio",
+  "accent": "#2ec4b6",
+  "accent2": "#ff6b6b",
+  "span": "1978 to 1981",
+  "players": "1–2",
+  "time": "About an hour",
+  "cover": "resort-cover",
+  "aerial": "aerial-resort",
+  "map": [47, 70],
+  "cover_alt": "A painting: a white modernist resort hotel on a tropical island with a turquoise pool, palm trees and a bay beyond",
+  "description": "Five Atari 2600 sports cartridges, played in order, make one week at an island resort, from the morning tennis court to fight night on the lawn. An unofficial Cartridge World.",
+  "shelf_line": "A week at an island resort, one sport a day.",
+  "tagline": "Tennis, baseball, bowling, golf and boxing. One week at Halcyon Key.",
+  "premise_title": "Welcome to Halcyon Key",
+  "premise": [
+    "Halcyon Key is a small island resort with a white hotel, a pool shaped like a kidney and a list of activities pinned up in the lobby. You have booked a week. Every day there is one event, and the front desk keeps score.",
+    "Five sports cartridges from 1978 to 1981 make up the program. Tennis, baseball, bowling, golf and boxing: if that list sounds familiar, it should. The same five sports came in the box with a famous motion-control console a generation later. The 2600 had them first, one cartridge at a time.",
+    "Bring a friend if you can. Every chapter works for two guests, and the scorecard has room for both."
+  ],
+  "thread": "<p><b>Room 2600.</b> Your key has a brass tag with the room number on it, and the front desk asks for it at every event. Leave it on the scorecard and they will know whose week it was.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one week, and how each day goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "Monday: the morning court",
+      "cart": "Tennis",
+      "link": "https://en.wikipedia.org/wiki/Tennis_(1981_video_game)",
+      "designer": "Alan Miller",
+      "publisher": "Activision",
+      "year": 1981,
+      "controller": "Joystick",
+      "setup": "Game 1 against the house pro (the computer), or game 2 against a friend. Difficulty switches on B.",
+      "art": "resort-1",
+      "alt": "A painting: two players in white on a tennis court beside the sea, palm trees and sailboats behind",
+      "blurb": "The first morning, before the heat. The house pro is waiting on the court by the water and plays one full set, first to six games and two ahead. The pro does not get tired, and you will."
+    },
+    {
+      "subtitle": "Tuesday: the beach diamond",
+      "cart": "Home Run",
+      "link": "https://en.wikipedia.org/wiki/Home_Run_(video_game)",
+      "designer": "Bob Whitehead and Dave Rolfe",
+      "publisher": "Atari",
+      "year": 1978,
+      "controller": "Joystick",
+      "setup": "Game 1 against the staff team (one player, using the right joystick), or game 5 for two guests. Difficulty switches set by Monday's hand-off.",
+      "art": "resort-2",
+      "alt": "A painting: a batter swings at a seaside ballpark at sunset, palm trees and the ocean beyond the fence",
+      "blurb": "Guests against staff, nine innings, on a diamond that runs right down to the sand. The waiters play every year and they are good. A tie is a tie, and the bar opens either way."
+    },
+    {
+      "subtitle": "Wednesday: the lanes",
+      "cart": "Bowling",
+      "link": "https://en.wikipedia.org/wiki/Bowling_(1979_video_game)",
+      "designer": "Larry Kaplan",
+      "publisher": "Atari",
+      "year": 1979,
+      "controller": "Joystick",
+      "setup": "Game 1 or 2 (curve ball) or game 5 or 6 (straight ball), set by Tuesday's hand-off. Odd numbers are one guest, even numbers two.",
+      "art": "resort-3",
+      "alt": "A painting: a glowing 1950s bowling alley inside a resort hotel at night, pins flying",
+      "blurb": "It rained on Wednesday. The resort has four lanes in the basement, wood panelling and a cocktail bar. Ten frames. A perfect game is 300, and nobody at Halcyon Key has ever bowled one."
+    },
+    {
+      "subtitle": "Thursday: the cliff course",
+      "cart": "Golf",
+      "link": "https://en.wikipedia.org/wiki/Golf_(Atari_2600_video_game)",
+      "designer": "Mike Lorenzen",
+      "publisher": "Atari",
+      "year": 1980,
+      "controller": "Joystick",
+      "setup": "One or two players. Each guest's difficulty switch is set by Wednesday's hand-off.",
+      "art": "resort-4",
+      "alt": "A painting: a golfer swings on a cliff-top green above crashing waves, palm trees around",
+      "blurb": "Nine holes along the cliffs, par 36. The rough eats balls, and in the tall grass you cannot even see where yours went. Beat par and your name goes on the board in the clubhouse."
+    },
+    {
+      "subtitle": "Friday: fight night on the lawn",
+      "cart": "Boxing",
+      "link": "https://en.wikipedia.org/wiki/Boxing_(1980_video_game)",
+      "designer": "Bob Whitehead",
+      "publisher": "Activision",
+      "year": 1980,
+      "controller": "Joystick",
+      "setup": "Game 1 against the resort's champion (the computer), or game 2 for two guests. Difficulty switches set by Thursday's hand-off.",
+      "art": "resort-5",
+      "alt": "A painting: two boxers in a ring on a lantern-lit lawn at night, palm trees and the moon over the sea",
+      "blurb": "The last night. They string lanterns over the lawn and set up a ring, and the guests dress for dinner to watch. Two minutes, one round. A hundred points is a knockout, and the week is over.",
+      "note": "Boxing shows its fighters from directly above, because two figures seen from the side would have flickered. Here it is how the guests on the hotel balconies saw it."
+    }
+  ],
+  "handoffs_intro": "Each day's result sets something for the next one. With two guests, each sets their own switch: the left switch belongs to the left player, the right switch to the right.",
+  "handoffs": [
+    {"from": "Tennis", "to": "Home Run", "text": "Lost the set? You are sunburnt and stiff, and everything moves slower: put your Home Run switch on A. Won it, leave it on B."},
+    {"from": "Home Run", "to": "Bowling", "text": "Win the ball game and the house pro teaches you the hook: bowl the curve ball, game 1 or 2. Lose or tie, and you bowl it straight, game 5 or 6."},
+    {"from": "Bowling", "to": "Golf", "text": "Bowled over 150? You are on form, so the greenkeeper cuts the cups small: Golf switch on A. Under 150, switch on B, with the big cup and a ball that stops at the rough."},
+    {"from": "Golf", "to": "Boxing", "text": "Finish within five of par and you go into the ring fresh, switch on B. More than five over and you spent the afternoon at the bar: switch on A, and your boxer is slower."}
+  ],
+  "passport": {
+    "stamp": "Halcyon Key",
+    "title": "Scorecard, room 2600",
+    "line": "One week, five events. Fill it in as you go, or print it and hand it in at the front desk.",
+    "prompts": ["Games won in the set", "Final score, nine innings", "Ten-frame total", "Strokes over nine holes", "Points, or the knockout"]
+  },
+  "play_notes": [
+    "In one-player Home Run, you play with the joystick in the right port. Every other chapter uses the left joystick for one player.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule on the scorecard."
+  ]
+}

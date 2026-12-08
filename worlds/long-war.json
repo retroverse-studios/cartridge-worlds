@@ -1,0 +1,110 @@
+{
+  "slug": "long-war",
+  "title": "The Long War",
+  "domain": "long-war.retroverse.studio",
+  "accent": "#e8b04a",
+  "accent2": "#c0392b",
+  "span": "1977 to 1982",
+  "players": "1–2",
+  "time": "About an hour",
+  "cover": "war-cover",
+  "aerial": "aerial-war",
+  "map": [79, 34],
+  "cover_alt": "A painting: a soldier with a radio headset kneels on a hillside at dusk while jets and smoke fill the sky behind him",
+  "description": "Five Atari 2600 cartridges, played in order, tell one war from a border skirmish to the last night. An unofficial Cartridge World.",
+  "shelf_line": "One war, from a border skirmish to the last night.",
+  "tagline": "It started as two tanks and a hedge. It ended with the sky on fire.",
+  "premise_title": "Nobody remembers who fired first",
+  "premise": [
+    "The war in this world never gets a name. It starts on a quiet border between two farming countries, with two tanks and an argument over a field. By the end it has reached the harbours, the rivers, the desert roads and finally the sky over every town on the coast.",
+    "Five cartridges from 1977 to 1982 follow it as it grows. The early carts are small and plain because the war was small and plain. The later ones are faster and louder because by then everyone was in it. Played in order, the jump from Combat's two-colour field to Missile Command's burning skyline is the story.",
+    "The war has no victory screen, and neither does the last cart. That is the point. You play the last chapter for as long as the cities last."
+  ],
+  "thread": "<p><b>Wren.</b> One radio callsign runs through every chapter. Wren drives the first tank, mans a harbour gun, flies the river and the convoy, and is the voice on the radio at the last base. Whoever wins chapter 1 is Wren for the rest of the war.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they tell one war, and a result in each sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The border",
+      "cart": "Combat",
+      "link": "https://en.wikipedia.org/wiki/Combat_(video_game)",
+      "designer": "Joe Decuir and Larry Wagner",
+      "publisher": "Atari",
+      "year": 1977,
+      "controller": "Two joysticks",
+      "setup": "Game 1 (Tank). Both difficulty switches on B. Needs two players.",
+      "art": "war-1",
+      "alt": "A painting: two old tanks duel across a misty field of hedgerows beside a ruined farmhouse",
+      "blurb": "Two tanks, one field, two minutes and sixteen seconds. Nobody in either capital has heard of this place yet. The tank that wins carries the callsign Wren from here on, and the war follows Wren."
+    },
+    {
+      "subtitle": "The harbour",
+      "cart": "Air-Sea Battle",
+      "link": "https://en.wikipedia.org/wiki/Air-Sea_Battle",
+      "designer": "Larry Kaplan",
+      "publisher": "Atari",
+      "year": 1977,
+      "controller": "Joystick",
+      "setup": "Game 3 (Anti-Aircraft, one player against the computer), or game 6 if the border went badly. Wren takes the right gun.",
+      "art": "war-2",
+      "alt": "A painting: guns on a stone harbour wall fire at low bombers over a grey sea",
+      "blurb": "The border did not hold the war. Bombers come in low over the harbour, and Wren is on the wall with a gun that only aims three ways. The computer works the other gun and never stops firing, which is what it felt like."
+    },
+    {
+      "subtitle": "The river",
+      "cart": "River Raid",
+      "link": "https://en.wikipedia.org/wiki/River_Raid",
+      "designer": "Carol Shaw",
+      "publisher": "Activision",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 1. Difficulty switches set by the harbour hand-off.",
+      "art": "war-3",
+      "alt": "A painting: a jet flies low along a winding river in a green canyon, past boats and a bridge",
+      "blurb": "Now Wren flies. The only way into the enemy's country is up the river, under their radar, and the river does not end. Bridges come down behind you. Fuel is everything. The mission is to get as far as you can."
+    },
+    {
+      "subtitle": "The convoy",
+      "cart": "Chopper Command",
+      "link": "https://en.wikipedia.org/wiki/Chopper_Command",
+      "designer": "Bob Whitehead",
+      "publisher": "Activision",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 1 (Cadet) or game 3 (Commander), set by the river hand-off.",
+      "art": "war-4",
+      "alt": "A painting: a military helicopter flies low over desert at sunset, guarding a line of trucks",
+      "blurb": "Supplies cross the desert by truck, and the trucks are easy targets. Wren takes a helicopter and keeps the convoy alive, one wave at a time. The scanner at the bottom of the screen is the only map anyone has left."
+    },
+    {
+      "subtitle": "The last night",
+      "cart": "Missile Command",
+      "link": "https://en.wikipedia.org/wiki/Missile_Command",
+      "designer": "Rob Fulop",
+      "publisher": "Atari",
+      "year": 1981,
+      "controller": "Joystick",
+      "setup": "Game 1. Left difficulty switch set by the convoy hand-off.",
+      "art": "war-5",
+      "alt": "A painting: a hilltop missile base at night as missiles streak in and the sky erupts in fire",
+      "blurb": "Everything comes down to one base on a hill and six towns along the coast. Wren is the voice on the radio, calling the shots. Nobody wins this chapter. You play until the last town goes dark, and the score is how long they lasted.",
+      "note": "Missile Command has no victory screen and is the reason this world exists. The war has to end somewhere, and the cart already knows where."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the war yourself. Each result sets a game number or a difficulty switch in the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {"from": "Combat", "to": "Air-Sea Battle", "text": "The winner is Wren. If Wren won by five hits or more, the border collapsed in your favour: play game 3. If it was closer, the harbour is cluttered with wreckage: play game 6, the same fight with obstacles in the air."},
+    {"from": "Air-Sea Battle", "to": "River Raid", "text": "If Wren finished ahead of the computer, the harbour held and the engineers had time: set the difficulty switches to B, so missiles can be steered. If the computer won, set them to A. Your missiles fly straight."},
+    {"from": "River Raid", "to": "Chopper Command", "text": "Got past 10,000 points on the river? Command noticed. Play game 3, Commander. Under 10,000, play game 1, Cadet."},
+    {"from": "Chopper Command", "to": "Missile Command", "text": "If Wren scored 10,000 or more over the convoy, the base got its supplies: leave the left switch on B. Under 10,000, the shipment never came. Set it to A, and your missiles fly slower."}
+  ],
+  "passport": {
+    "stamp": "Service record",
+    "title": "Callsign Wren",
+    "line": "One war, five postings. Fill it in as you go, or print it and keep it with the carts.",
+    "prompts": ["Who won the border, and by how much", "Wren's score against the computer", "Points on the river", "Points over the convoy", "The wave the last town fell on"]
+  },
+  "play_notes": [
+    "Chapter 1 needs two players, since Combat has no computer opponent. After that the war is one player's, or two taking turns in the carts that allow it.",
+    "The numbers in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
+  ]
+}

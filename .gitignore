@@ -1,0 +1,6 @@
+build/
+art-src/rejected/
+art-src/*.log
+._*
+.DS_Store
+__pycache__/
