@@ -267,12 +267,13 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
     devices = "".join(f'<div><p class="over">{E(d["n"])}</p><h3>{E(d["title"])}</h3><p>{d["text"]}</p></div>' for d in hub["devices"])
     intro = "".join(f"<p>{p}</p>" for p in hub["intro"])
     origin = "".join(f"<p>{p}</p>" for p in hub["origin"])
+    prior = "".join(f'<div><p class="over">{E(d["n"])}</p><h3><a href="{E(d["link"])}">{E(d["title"])}</a></h3><p>{d["text"]}</p></div>' for d in hub["prior"])
     parts = [head("Cartridge Worlds", hub["description"], "#f0a040", HUB_URL, "assets/map.jpg"),
              '<body style="--accent:#f0a040">',
              f"""<a class="skip" href="#main">Skip to the page</a>
 <header class="bar"><div class="wrap">
   <a class="brand" href="./">Cartridge Worlds</a>
-  <nav><a href="#map">The map</a><a href="#idea">The idea</a><a href="#shelf">The shelf</a><a href="#origin">Where it started</a></nav>
+  <nav><a href="#map">The map</a><a href="#idea">The idea</a><a href="#prior">Prior art</a><a href="#shelf">The shelf</a><a href="#origin">Where it started</a></nav>
 </div></header>
 <main id="main">
 <div class="hub-head"><div class="wrap">
@@ -287,6 +288,11 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
 <section id="idea"><div class="wrap">
   <div class="prose"><p class="over">The idea</p><h2>Old carts, new order</h2>{intro}</div>
   <div class="devices">{devices}</div>
+</div></section>
+<section id="prior"><div class="wrap">
+  <div class="prose"><p class="over">Prior art</p><h2>Who did it first</h2><p>{hub['prior_intro']}</p></div>
+  <div class="devices">{prior}</div>
+  <p class="dim" style="margin-top:1.5rem;font-size:.9rem">Atari Force and Swordquest are named here as inspiration only. Their names, characters and artwork belong to their owners, and none of them is used on these pages.</p>
 </div></section>
 <section id="shelf"><div class="wrap">
   <p class="over">The shelf</p><h2>The worlds so far</h2>

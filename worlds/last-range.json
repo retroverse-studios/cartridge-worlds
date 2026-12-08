@@ -2,7 +2,6 @@
   "slug": "last-range",
   "title": "The Last Range",
   "domain": "last-range.retroverse.studio",
-  "hold": "Waiting for the homebrew authors' OK",
   "accent": "#e8833a",
   "accent2": "#b23a2a",
   "span": "1978 to 2024",
@@ -134,5 +133,5 @@
     "Two of the chapters are modern releases sold by their makers. Casey's Gold comes from Audacity Games. Gunfight was a 2001 cartridge from XYPE, sold through AtariAge. Follow the links to their makers' pages.",
     "The Gunfight switch settings come from reading the game's published source code and haven't been checked on a cartridge. The thresholds in the hand-offs are a first draft too. If one feels unfair, change it and write your rule in the passport."
   ],
-  "made_extra": "<p>Casey's Gold and Gunfight belong to living authors. Both are credited by name here and linked to their own pages, and this page goes public only once they have agreed.</p>"
+  "made_extra": "<p>Casey's Gold and Gunfight belong to living authors. Both are credited by name here and linked to their own pages, and both have been told about this page. If either would rather be left out, the chapter will change.</p>"
 }

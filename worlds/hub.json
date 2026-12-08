@@ -42,10 +42,31 @@
       "text": "Flicker, blocky people, black screens and games that never end get a reason in the story instead of an apology. Missile Command cannot be won, so in a war story it is the last chapter."
     }
   ],
-  "shelf_line": "Eleven worlds are open. The Last Range opens once its homebrew authors say yes.",
+  "shelf_line": "Twelve worlds so far. More will turn up as the shelf grows.",
   "soon": [],
   "origin": [
     "Cartridge Worlds grew out of The Deep Six, the studio's first try at a story told by play order. It is six original carts, each a plain 4K game in the style of 1980, and the numbered order makes one trip down through the world and out the far side.",
     "Honestly, the games themselves came out a little basic. The idea worked better than the carts did. These pages take the same idea and use the deep shelf of games that already exist, many of them better than anything we could fit in 4K."
+  ],
+  "prior_intro": "The idea of reading unrelated cartridges as one world isn't ours. These three did it first, and this project borrows from all of them.",
+  "prior": [
+    {
+      "n": "The direct inspiration",
+      "title": "Atari Force",
+      "link": "https://en.wikipedia.org/wiki/Atari_Force",
+      "text": "In 1982 Atari and DC Comics packed small comic books in with five games: Defender, Berzerk, Star Raiders, Phaser Patrol and Galaxian. The comics told one story about one crew, and suddenly five unrelated carts were chapters of the same universe. Cartridge Worlds is that idea, made on purpose and on a web page."
+    },
+    {
+      "n": "Two carts, one ship",
+      "title": "Atlantis and Cosmic Ark",
+      "link": "https://en.wikipedia.org/wiki/Cosmic_Ark",
+      "text": "Imagic linked two of its own games. The ship that escapes at the end of Atlantis is the Cosmic Ark, and the Atlantis manual points you to the next cart. It's the only real link between two carts in this project, and The Ark Cycle is built on it."
+    },
+    {
+      "n": "Story, print and cartridge",
+      "title": "Swordquest",
+      "link": "https://en.wikipedia.org/wiki/Swordquest",
+      "text": "Atari's Swordquest series ran a story across several cartridges, with comics in the box and clues hidden between the game and the page. It showed that the box, the paper and the game can be one experience."
+    }
   ]
 }
