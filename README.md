@@ -30,7 +30,7 @@ Then commit here, and commit and push each changed `build/<slug>/` repo.
 
 | World | Repo | Status |
 | --- | --- | --- |
-| The Last Range | `last-range` | built, private until the Gunfight and Casey's Gold authors agree |
+| The Last Range | `last-range` | live |
 | One Driver | `one-driver` | live |
 | The Space Age | `space-age` | live |
 | The Long War | `long-war` | live |
