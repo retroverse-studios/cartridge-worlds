@@ -1,0 +1,98 @@
+{
+  "slug": "other-expeditions",
+  "title": "The Other Expeditions",
+  "domain": "other-expeditions.retroverse.studio",
+  "accent": "#8fd14f",
+  "accent2": "#e8a33a",
+  "span": "1982 to 1984",
+  "players": "1",
+  "time": "About two hours",
+  "cover": "expeditions-cover",
+  "aerial": "expeditions-aerial",
+  "map": [
+    34,
+    50
+  ],
+  "cover_alt": "A painting: a jungle explorer in a pith helmet swings on a vine over a pit of crocodiles, gold glinting below",
+  "description": "Three Atari 2600 cartridges, played in order, tell of the expeditions that went down into the earth before The Deep Six: a jungle, a rescue shaft and the lost caverns. An unofficial Cartridge World.",
+  "shelf_line": "The parties that went down before The Deep Six.",
+  "tagline": "Before anyone went down the trench, other people went down other holes. Some of them came back.",
+  "premise_title": "Who went down first",
+  "premise": [
+    "The Deep Six is RetroVerse Studios' own series: six small carts about one trip down through the world. This page is its unofficial prequel, told with other people's games. Before that trip there were other expeditions, and they went down through jungle, mine shafts and caverns.",
+    "Three Activision carts from 1982 to 1984 follow them. The first is a race against the clock across a jungle that loops back on itself. The second is a rescue in the shafts underneath it. The last goes all the way down to the lost caverns, and unlike almost everything else on the 2600, it ends.",
+    "This world is kept apart from The Deep Six on purpose. Those are our games. These are someone else's, and the link is only a story."
+  ],
+  "thread": "<p><b>The rope.</b> Every expedition leaves a rope behind for the next one: a vine over the tar pit, a line down the shaft, a ladder into the caverns. The trench in The Deep Six begins where the last rope ends.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they go further down each time, and how each expedition does sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The jungle",
+      "cart": "Pitfall!",
+      "link": "https://en.wikipedia.org/wiki/Pitfall!",
+      "designer": "David Crane",
+      "publisher": "Activision",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "One game, nothing to set. You have twenty minutes and three lives.",
+      "art": "expeditions-1",
+      "alt": "A painting: an explorer runs a jungle path past tar pits, crocodiles and rolling logs, a tunnel below",
+      "blurb": "The first expedition had twenty minutes before the light failed and a jungle that went round in a circle. Tar pits, crocodiles, rolling logs and a tunnel underneath where the scorpions live. Grab what treasure you can. When the clock runs out, the expedition is over."
+    },
+    {
+      "subtitle": "The shaft",
+      "cart": "H.E.R.O.",
+      "link": "https://en.wikipedia.org/wiki/H.E.R.O._(video_game)",
+      "designer": "John Van Ryzin",
+      "publisher": "Activision",
+      "year": 1984,
+      "controller": "Joystick",
+      "setup": "Game 1, or game 2 (starting at level 5) if the jungle hand-off says so.",
+      "art": "expeditions-2",
+      "alt": "A painting: a rescuer in a helmet with a pack on his back climbs through a mine shaft lit by lava",
+      "blurb": "Under the jungle there were mines, and the miners got trapped. The second expedition was a rescue: a helicopter pack, a helmet laser, a handful of dynamite and a lamp that goes out if you touch the wrong thing. Every level is a miner waiting at the bottom."
+    },
+    {
+      "subtitle": "The lost caverns",
+      "cart": "Pitfall II: Lost Caverns",
+      "link": "https://en.wikipedia.org/wiki/Pitfall_II:_Lost_Caverns",
+      "designer": "David Crane",
+      "publisher": "Activision",
+      "year": 1984,
+      "controller": "Joystick",
+      "setup": "One game, nothing to set. No timer and no game over.",
+      "art": "expeditions-3",
+      "alt": "A painting: a lion on a rock ledge beside a waterfall in a cavern",
+      "blurb": "The last party went down into the caverns themselves, looking for a lost niece, her cat and a stone the size of a fist. Rivers, condors, eels, bats, and red crosses that bring you back when you fall. Find all three and the expedition ends. Most 2600 carts never do that.",
+      "note": "Pitfall II has a real ending, rare on the 2600. It closes this world, and it is where The Deep Six picks up."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the expedition yourself. Each result sets a game number or a target in the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {
+      "from": "Pitfall!",
+      "to": "H.E.R.O.",
+      "text": "Got through twenty minutes with 20,000 points or more? The mining company trusts you with the deep end: play game 2, starting at level 5. Less, play game 1 from the top."
+    },
+    {
+      "from": "H.E.R.O.",
+      "to": "Pitfall II",
+      "text": "Pitfall II has nothing to set, so the hand-off is a target. If you rescued ten miners or more, the caverns are a victory lap: aim for every gold bar. Fewer, and the target is just to come out the other end."
+    }
+  ],
+  "passport": {
+    "stamp": "Field notes",
+    "title": "The expeditions",
+    "line": "Three parties, one hole. Fill it in as you go, or print it and keep it with the carts.",
+    "prompts": [
+      "Points and treasures in twenty minutes",
+      "Miners rescued",
+      "Gold bars found, and did you finish?"
+    ]
+  },
+  "play_notes": [
+    "An earlier draft added Miner 2049er as a fourth expedition. Its 2600 version was licensed from Big Five Software, and the current rights are unclear, so it is left out until that is settled.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
+  ],
+  "made_extra": "<p>The Deep Six is an original series by RetroVerse Studios, and nothing on this page is part of it. This is a fan page that links other people's games to it as a story, and nothing more.</p>"
+}

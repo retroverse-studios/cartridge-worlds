@@ -9,7 +9,10 @@
   "time": "About an hour",
   "cover": "drive-cover",
   "aerial": "aerial-drive",
-  "map": [52, 22],
+  "map": [
+    37,
+    15
+  ],
   "cover_alt": "A painting: a racing driver in a white suit and helmet sits in a red race car at dawn, other cars on the track behind",
   "description": "Six Atari 2600 cartridges, played in order, make one racing career, from a five-second drag strip to the long drive home. An unofficial Cartridge World.",
   "shelf_line": "A whole racing career, from the drag strip to the drive home.",
@@ -105,17 +108,44 @@
   ],
   "handoffs_intro": "Nothing passes between the carts, so you carry the career yourself. Each result sets a switch, a game number or a target in the next chapter. Write them in the passport as you go.",
   "handoffs": [
-    {"from": "Dragster", "to": "Street Racer", "text": "Under 6.5 seconds on the strip and the town treats you like a driver: left switch on B, so a crash only costs you time. Slower, or a blown engine, and they treat you like a show-off: left switch on A, so every crash costs a point."},
-    {"from": "Street Racer", "to": "Indy 500", "text": "Finish main street with 20 points or more and the team trusts you with full power: left switch on A, faster and harder to hold. Fewer than 20, left switch on B."},
-    {"from": "Indy 500", "to": "Grand Prix", "text": "Five laps or more in the sixty seconds earns the big race: Grand Prix game 3, Le Mans, with two bridges. Fewer than five, game 1, Watkins Glen."},
-    {"from": "Grand Prix", "to": "Enduro", "text": "Enduro has nothing to set, so the hand-off is a target. If you raced Le Mans, you need to last two full days to call the career a success. If you raced Watkins Glen, one day is enough."},
-    {"from": "Enduro", "to": "Night Driver", "text": "One day or less on the long race: game 5, the easy road, right switch on B. A tired driver goes slow. Two or three days: game 6. Four days or more: game 7, the hard road, right switch on A."}
+    {
+      "from": "Dragster",
+      "to": "Street Racer",
+      "text": "Under 6.5 seconds on the strip and the town treats you like a driver: left switch on B, so a crash only costs you time. Slower, or a blown engine, and they treat you like a show-off: left switch on A, so every crash costs a point."
+    },
+    {
+      "from": "Street Racer",
+      "to": "Indy 500",
+      "text": "Finish main street with 20 points or more and the team trusts you with full power: left switch on A, faster and harder to hold. Fewer than 20, left switch on B."
+    },
+    {
+      "from": "Indy 500",
+      "to": "Grand Prix",
+      "text": "Five laps or more in the sixty seconds earns the big race: Grand Prix game 3, Le Mans, with two bridges. Fewer than five, game 1, Watkins Glen."
+    },
+    {
+      "from": "Grand Prix",
+      "to": "Enduro",
+      "text": "Enduro has nothing to set, so the hand-off is a target. If you raced Le Mans, you need to last two full days to call the career a success. If you raced Watkins Glen, one day is enough."
+    },
+    {
+      "from": "Enduro",
+      "to": "Night Driver",
+      "text": "One day or less on the long race: game 5, the easy road, right switch on B. A tired driver goes slow. Two or three days: game 6. Four days or more: game 7, the hard road, right switch on A."
+    }
   ],
   "passport": {
     "stamp": "Licence",
     "title": "Driver number 9",
     "line": "One career, six cars. Fill it in as you go, or print it and keep it in the glovebox.",
-    "prompts": ["Best time on the strip", "Points on main street", "Laps in sixty seconds", "Course and finishing time", "Days lasted", "How far you drove home"]
+    "prompts": [
+      "Best time on the strip",
+      "Points on main street",
+      "Laps in sixty seconds",
+      "Course and finishing time",
+      "Days lasted",
+      "How far you drove home"
+    ]
   },
   "play_notes": [
     "This world uses four kinds of controller: a joystick, a pair of paddles, the driving controller for Indy 500 and a single paddle for Night Driver. The driving controller looks like a paddle but spins all the way round, and Indy 500 needs it.",

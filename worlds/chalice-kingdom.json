@@ -1,0 +1,116 @@
+{
+  "slug": "chalice-kingdom",
+  "title": "The Chalice Kingdom",
+  "domain": "chalice-kingdom.retroverse.studio",
+  "accent": "#e6c24a",
+  "accent2": "#7a3fbf",
+  "span": "1980 to 1988",
+  "players": "1–2",
+  "time": "About two hours",
+  "cover": "chalice-cover",
+  "aerial": "chalice-aerial",
+  "map": [
+    10,
+    50
+  ],
+  "cover_alt": "A painting: a golden chalice glows on a stone altar in a dark castle hall, a dragon in the shadows and a knight in the doorway",
+  "description": "Four Atari 2600 cartridges, played in order, tell one kingdom across the generations: the chalice, the dragon's treasure, the manor that remains and what lies under it. An unofficial Cartridge World.",
+  "shelf_line": "One kingdom across generations, and what lies under the manor.",
+  "tagline": "A chalice, a dragon's hoard, a haunted manor and the dark beneath it. One kingdom, a few hundred years.",
+  "premise_title": "What happened to the chalice",
+  "premise": [
+    "Long ago an evil magician stole the kingdom's enchanted chalice and hid it somewhere among three castles, a labyrinth and the catacombs. A knight brought it home. That is the first chapter, and it is the happy one.",
+    "The rest is what came after. The kingdom grows rich, and a dragon moves in to guard the treasure. Centuries later the last castle is a manor on a hill, and the chalice is a broken urn on its shelf. By the end the manor is gone, and only the chambers under it are left.",
+    "Four carts from 1980 to 1988 cover all of it. They get darker as the kingdom gets older, and that suits the story."
+  ],
+  "thread": "<p><b>The chalice.</b> It is won back in Adventure and sits in the dragon's treasure room in Dragonfire. Later it is the urn broken into three pieces in Haunted House. In Dark Chambers, whatever is left of it lies somewhere under the floor.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they tell one kingdom's history, and a result in each sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The chalice",
+      "cart": "Adventure",
+      "link": "https://en.wikipedia.org/wiki/Adventure_(1980_video_game)",
+      "designer": "Warren Robinett",
+      "publisher": "Atari",
+      "year": 1980,
+      "controller": "Joystick",
+      "setup": "Level 2, the full kingdom. Both difficulty switches on B.",
+      "art": "chalice-1",
+      "alt": "A painting: a golden castle on a hill above a winding road, a dark dragon in the foreground",
+      "blurb": "The kingdom's chalice has been stolen and hidden. Find the keys, get past three dragons and a bat who steals whatever you put down, and carry the chalice back to the golden castle. The knight is a square, and that has never once mattered.",
+      "note": "Adventure also holds the hidden room with its maker's name in it, often called the first console Easter egg. Finding it isn't part of this world, but nothing stops you."
+    },
+    {
+      "subtitle": "The hoard",
+      "cart": "Dragonfire",
+      "link": "https://en.wikipedia.org/wiki/Dragonfire_(video_game)",
+      "designer": "Bob Smith",
+      "publisher": "Imagic",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Choose the dragon with Game Select, as the chalice hand-off says. Two players take turns.",
+      "art": "chalice-2",
+      "alt": "A painting: a dragon looms over two figures running beneath a castle arch",
+      "blurb": "Generations later the kingdom is rich, and a dragon has moved into the treasure rooms. The chalice sits on a shelf among the gold. A young prince runs the drawbridge under fireballs and grabs what he can. Every room cleared brings a meaner dragon."
+    },
+    {
+      "subtitle": "The manor",
+      "cart": "Haunted House",
+      "link": "https://en.wikipedia.org/wiki/Haunted_House_(video_game)",
+      "designer": "James Andreasen",
+      "publisher": "Atari",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 2 or 3, set by the hoard hand-off. Left difficulty switch on B, so lightning helps you see.",
+      "art": "chalice-3",
+      "alt": "A painting: a dark manor on a hill at night with one lit window, bats and a spider on the gate",
+      "blurb": "All that is left of the castles is a manor on a hill, and the chalice broke long ago. Its three pieces are somewhere in the house, which is dark and not empty. Find all three, put them together and carry them out the front door. All you can see is your own eyes and the match you are holding."
+    },
+    {
+      "subtitle": "Underneath",
+      "cart": "Dark Chambers",
+      "link": "https://en.wikipedia.org/wiki/Dark_Chambers",
+      "designer": "John Palevich",
+      "publisher": "Atari",
+      "year": 1988,
+      "controller": "Joystick",
+      "setup": "Skill level set by the manor hand-off, chosen on the title screen. Two players work together.",
+      "art": "chalice-4",
+      "alt": "A painting: an adventurer with a torch faces skeletons and ghouls rising from a dark dungeon",
+      "blurb": "The manor is gone, and the chambers under it have been opened. Twenty-six levels down, lettered A to Z, full of the things the kingdom buried. It's the oldest place in the kingdom, and nobody remembers what was down there."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the kingdom yourself. Each result sets a game number or a skill level in the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {
+      "from": "Adventure",
+      "to": "Dragonfire",
+      "text": "Brought the chalice home in under ten minutes? The kingdom grew strong and the dragon is a young one: face dragon 1, the slow green one. Slower than that, dragon 3. Didn't get it home at all, dragon 5."
+    },
+    {
+      "from": "Dragonfire",
+      "to": "Haunted House",
+      "text": "Clear three treasure rooms or more and the family kept its keys: play game 2, dark but with unlocked doors. Fewer, and the doors are locked: game 3, with the master key in the first room."
+    },
+    {
+      "from": "Haunted House",
+      "to": "Dark Chambers",
+      "text": "Carry the whole urn out with matches to spare and go down at the low skill level. Get it out by a thread, medium. Lose the urn, or all nine lives, and go down at high."
+    }
+  ],
+  "passport": {
+    "stamp": "Royal chronicle",
+    "title": "The chalice's keepers",
+    "line": "One kingdom, four ages. Fill it in as you go, or print it and keep it with the carts.",
+    "prompts": [
+      "Time to bring the chalice home",
+      "Treasure rooms cleared",
+      "Urn pieces found, matches used",
+      "Deepest letter reached"
+    ]
+  },
+  "play_notes": [
+    "Dark Chambers came late, in 1988, and isn't as easy to find as the others. If you can't get it, the story ends in the manor, which works too.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
+  ]
+}

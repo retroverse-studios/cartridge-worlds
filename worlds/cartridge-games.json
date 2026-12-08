@@ -1,0 +1,136 @@
+{
+  "slug": "cartridge-games",
+  "title": "The Cartridge Games",
+  "domain": "cartridge-games.retroverse.studio",
+  "accent": "#f5c542",
+  "accent2": "#3a7bd5",
+  "span": "1977 to 1987",
+  "players": "1–4",
+  "time": "About two hours",
+  "cover": "games-cover",
+  "aerial": "games-aerial",
+  "map": [
+    89,
+    83
+  ],
+  "cover_alt": "A painting: a torch runner raises a flame in a huge stadium full of fireworks and the banners of invented nations",
+  "description": "Five Atari 2600 sports cartridges, played in order, make one imaginary Olympiad, from the opening exhibition to the closing ceremony, with a medal table you fill in. An unofficial Cartridge World.",
+  "shelf_line": "An Olympiad of invented nations, with a medal table you fill in.",
+  "tagline": "Five carts, ten years of 2600 sport, one games. Pick a nation and fill in the medal table.",
+  "premise_title": "Let the games begin",
+  "premise": [
+    "Every four years the island nations hold the Cartridge Games. Summer and winter happen at once, because the island has a stadium on the coast and a mountain with snow on it, and nobody wants to wait. Every nation sends one athlete, and the athlete does everything.",
+    "The program runs across five cartridges and ten years of 2600 sport. It opens with a 1977 exhibition match, works through a decathlon, a slalom and a hockey final, and closes with Summer Games, which ends with a ceremony.",
+    "You compete for a nation you make up. Name it on the medal table, give it colours, and play every event for it."
+  ],
+  "thread": "<p><b>The flame.</b> It is lit at the exhibition match and carried up the mountain for the slalom. In the last chapter it goes out at the closing ceremony. Your nation's name goes on every result.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one games, and how each event goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The exhibition",
+      "cart": "Video Olympics",
+      "link": "https://en.wikipedia.org/wiki/Video_Olympics",
+      "designer": "Joe Decuir",
+      "publisher": "Atari",
+      "year": 1977,
+      "controller": "Paddles",
+      "setup": "Game 1, against the computer. Two nations: pick any two-player game from the manual. Difficulty switches on B.",
+      "art": "games-1",
+      "alt": "A painting: two athletes play a fast ball game on a glowing court in a futuristic arena",
+      "blurb": "Before the real events, the nations play an exhibition of the oldest game there is: two paddles and a ball, first to 21. It doesn't count for medals. It decides who carries the flame in."
+    },
+    {
+      "subtitle": "The decathlon",
+      "cart": "The Activision Decathlon",
+      "link": "https://en.wikipedia.org/wiki/The_Activision_Decathlon",
+      "designer": "David Crane",
+      "publisher": "Activision",
+      "year": 1983,
+      "controller": "Joystick",
+      "setup": "Choose the number of contestants with Game Select, as the exhibition hand-off says. The difficulty switches are not used.",
+      "art": "games-2",
+      "alt": "A painting: a decathlete flies over the bar in a packed stadium",
+      "blurb": "Ten events in one day, from the 100 metres to the 1500. It wears out wrists and joysticks alike. The medal marks are the ones Activision once mailed patches for: 8,600 for bronze, 9,000 for silver and 10,000 for gold."
+    },
+    {
+      "subtitle": "The slalom",
+      "cart": "Skiing",
+      "link": "https://en.wikipedia.org/wiki/Skiing_(Atari_2600_video_game)",
+      "designer": "Bob Whitehead",
+      "publisher": "Activision",
+      "year": 1980,
+      "controller": "Joystick",
+      "setup": "The slalom game and the right difficulty switch are set by the decathlon hand-off. Left switch on B.",
+      "art": "games-3",
+      "alt": "A painting: a downhill skier races between slalom flags on a steep snowy mountain",
+      "blurb": "The flame goes up the mountain on a chairlift, and the athletes follow. One run through the gates, against the clock, with five seconds added for every gate you miss."
+    },
+    {
+      "subtitle": "The hockey final",
+      "cart": "Ice Hockey",
+      "link": "https://en.wikipedia.org/wiki/Ice_Hockey_(1981_video_game)",
+      "designer": "Alan Miller",
+      "publisher": "Activision",
+      "year": 1981,
+      "controller": "Joystick",
+      "setup": "Game 1 or game 3 against the computer, set by the slalom hand-off. Two nations: game 2 or 4.",
+      "art": "games-4",
+      "alt": "A painting: two ice hockey players battle for the puck on an outdoor rink below snowy mountains",
+      "blurb": "Two on two on the outdoor rink below the mountain, one three-minute period, most goals wins. The crowd is louder for this than for anything else at the games, and everyone knows it."
+    },
+    {
+      "subtitle": "The closing ceremony",
+      "cart": "Summer Games",
+      "link": "https://en.wikipedia.org/wiki/Summer_Games_(video_game)",
+      "designer": "Peter Engelbrite",
+      "publisher": "Epyx",
+      "year": 1987,
+      "controller": "Joystick",
+      "setup": "All seven events. Up to eight nations take part. For head-to-head races with two joysticks, set the left difficulty switch to A.",
+      "art": "games-5",
+      "alt": "A painting: a diver leaps above a pool in a packed stadium hung with flags",
+      "blurb": "The last day is seven events in a row: hurdles, swimming, the skeet range, the sprint, the relay, the pommel horse and the rowing. Whoever has the most medal points at the end is Grand Champion, and the cart holds a closing ceremony.",
+      "note": "Summer Games came out on the 2600 in 1987, three years after the original computer game. It closes this world because it has a ceremony built in."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so your nation carries its results itself. Each one sets a game number or a switch in the next event. Record every medal on the table as you go.",
+  "handoffs": [
+    {
+      "from": "Video Olympics",
+      "to": "Decathlon",
+      "text": "Won the exhibition? You carry the flame and compete alone against the medal marks. Lost, and the winner's nation joins you: play two contestants, a friend or yourself playing both, and you have to beat them as well as the marks."
+    },
+    {
+      "from": "Decathlon",
+      "to": "Skiing",
+      "text": "Gold in the decathlon: game 5, a new expert slalom every time, with the right switch on A so trees stand in front of the gates. Silver or bronze: game 3, right switch on B. No medal: game 1, the short course."
+    },
+    {
+      "from": "Skiing",
+      "to": "Ice Hockey",
+      "text": "Came down without missing a gate? Your team skates the high-speed final: game 3. Missed any, game 1. If you missed five or more, set your switch to A too: your team skates a quarter slower."
+    },
+    {
+      "from": "Ice Hockey",
+      "to": "Summer Games",
+      "text": "Won the final and your nation marches first: go straight into the events. Lost, and you get one practice heat of any event first. Hold Game Select to choose it."
+    }
+  ],
+  "passport": {
+    "stamp": "Medal table",
+    "title": "The Cartridge Games",
+    "line": "Name your nation, then record each event. For the decathlon, use the patch marks. For the others, set your own and stick to them.",
+    "prompts": [
+      "Exhibition result",
+      "Decathlon points and medal",
+      "Slalom time, gates missed",
+      "Final score",
+      "Medal points, Grand Champion?"
+    ]
+  },
+  "play_notes": [
+    "Video Olympics uses paddles. Every other event uses joysticks. The Decathlon plays every contestant from the left port, taking turns.",
+    "Summer Games is the only cart here from Epyx, and it came out late, in 1987. If you can't find it, the games close after the hockey final.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule on the medal table."
+  ]
+}

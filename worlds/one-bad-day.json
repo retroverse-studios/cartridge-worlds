@@ -1,0 +1,136 @@
+{
+  "slug": "one-bad-day",
+  "title": "One Bad Day",
+  "domain": "one-bad-day.retroverse.studio",
+  "accent": "#ffd23f",
+  "accent2": "#e63946",
+  "span": "1981 to 1983",
+  "players": "1–2",
+  "time": "About an hour",
+  "cover": "badday-cover",
+  "aerial": "badday-aerial",
+  "map": [
+    69,
+    83
+  ],
+  "cover_alt": "A painting: a small 1950s town main street in chaos, a fire truck racing past, a robber running from a policeman, chickens on the road",
+  "description": "Five Atari 2600 cartridges, played in order, make one terrible day in one small town, told as the evening paper's front page. An unofficial Cartridge World.",
+  "shelf_line": "A single town on a single day, told as a front page.",
+  "tagline": "A robbery, a bomber, a jammed highway, a lunch rush and a fire. All before dinner.",
+  "premise_title": "Stop the presses",
+  "premise": [
+    "Nothing ever happens in this town. Then, one Tuesday, everything does. A crook gets loose in the department store before nine. By mid-morning someone is dropping bombs off a roof on Main Street. The highway jams, the diner is swamped at lunch, and by evening a building is on fire.",
+    "Five cartridges from 1981 to 1983 make up the day. Most of them are endless: they just get faster until you drop, which is how a bad day feels. The last one can be won. The day ends with a rescue.",
+    "The evening paper prints all of it. Every chapter is a headline."
+  ],
+  "thread": "<p><b>The evening edition.</b> The town paper, the Evening Ledger, runs one front page for the whole day. Each chapter's title is its headline, and your results are the copy. The passport is the front page.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one day, morning to night, and how each part of it goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "Crook loose in store",
+      "cart": "Keystone Kapers",
+      "link": "https://en.wikipedia.org/wiki/Keystone_Kapers",
+      "designer": "Garry Kitchen",
+      "publisher": "Activision",
+      "year": 1983,
+      "controller": "Joystick",
+      "setup": "One game, nothing to set.",
+      "art": "badday-2",
+      "alt": "A painting: police officers hurry through a crowded department store",
+      "blurb": "Nine in the morning, and a crook is running through the department store with the takings. Up the escalators, past the bouncing balls and the toy planes, toward the roof. Catch him before he gets there. He will keep coming back all day.",
+      "note": "Keystone Kapers was made by Garry Kitchen, whose brother Dan began Casey's Gold as its sequel. That cart is in The Last Range."
+    },
+    {
+      "subtitle": "Bombs on Main Street",
+      "cart": "Kaboom!",
+      "link": "https://en.wikipedia.org/wiki/Kaboom!_(video_game)",
+      "designer": "Larry Kaplan",
+      "publisher": "Activision",
+      "year": 1981,
+      "controller": "Paddles",
+      "setup": "Game 1, or game 2 for two players taking turns. Your difficulty switch is set by the store hand-off.",
+      "art": "badday-1",
+      "alt": "A painting: a bandit on a rooftop at dawn beside buckets, the town street below",
+      "blurb": "Mid-morning, and somebody is up on the roof of the bank dropping lit bombs onto the street. The fire brigade is busy, so it falls to you with a stack of water buckets. Catch every one. Miss one and you lose a bucket."
+    },
+    {
+      "subtitle": "Highway at a standstill",
+      "cart": "Freeway",
+      "link": "https://en.wikipedia.org/wiki/Freeway_(video_game)",
+      "designer": "David Crane",
+      "publisher": "Activision",
+      "year": 1981,
+      "controller": "Joystick",
+      "setup": "Game number set by the Main Street hand-off. Difficulty switches on B. Two players can cross at once.",
+      "art": "badday-3",
+      "alt": "A painting: a chicken tries to cross a ten-lane highway full of trucks and cars at midday",
+      "blurb": "With Main Street shut, all the traffic in the county is on the highway, and the chickens from the feed store got out when the bombs went off. Get them across ten lanes, as many times as you can, in two minutes and sixteen seconds."
+    },
+    {
+      "subtitle": "Diner swamped at lunch",
+      "cart": "Pressure Cooker",
+      "link": "https://en.wikipedia.org/wiki/Pressure_Cooker_(video_game)",
+      "designer": "Garry Kitchen",
+      "publisher": "Activision",
+      "year": 1983,
+      "controller": "Joystick",
+      "setup": "Game 1 or game 3, set by the highway hand-off. Two players: game 2 or 4.",
+      "art": "badday-4",
+      "alt": "A painting: a crowded burger diner at lunchtime, plates piled high",
+      "blurb": "Everybody stuck on the highway is hungry, and they all stop at the same diner. Burgers come down the line and the orders change every minute. Get them right or your rating drops. When it hits zero, you're done for the day."
+    },
+    {
+      "subtitle": "Rescue at the Ledger building",
+      "cart": "Fire Fighter",
+      "link": "https://en.wikipedia.org/wiki/Fire_Fighter_(video_game)",
+      "designer": "Brad Stewart",
+      "publisher": "Imagic",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game number and left difficulty switch set by the lunch hand-off.",
+      "art": "badday-5",
+      "alt": "A painting: a firefighter on a tall ladder sprays water into a burning office building, a man waving from a top window",
+      "blurb": "Evening, and the newspaper's own building is on fire with somebody still on the top floor. Climb, spray, and get him to the ladder before the water runs out. This is the only chapter that can be won, and when you do, the town sings.",
+      "note": "Every other cart in this world is endless. Fire Fighter is not, so it ends the day."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the day yourself. Each result sets a switch or a game number in the next chapter. Write them on the front page as you go.",
+  "handoffs": [
+    {
+      "from": "Keystone Kapers",
+      "to": "Kaboom!",
+      "text": "Caught the crook without losing a single Kop? The town is calm: your Kaboom! switch on B, full-size buckets. Lost one or more, and everyone's rattled: switch on A, half-size buckets."
+    },
+    {
+      "from": "Kaboom!",
+      "to": "Freeway",
+      "text": "Scored 1,000 or more on Main Street and the road crews kept up: Freeway game 1. Under 1,000, the highway is backed up with fire trucks: game 3, heavier and faster."
+    },
+    {
+      "from": "Freeway",
+      "to": "Pressure Cooker",
+      "text": "Got a chicken across 15 times or more? Half the cooks made it in to work: game 1. Fewer, and you're short-staffed: game 3, less time for each order."
+    },
+    {
+      "from": "Pressure Cooker",
+      "to": "Fire Fighter",
+      "text": "Lasted three waves or more at the diner and the call came in early: game 8, a three-floor building, with the left switch on B, a slow fire. Fewer, and the fire had time to spread: game 1, ten floors, left switch on A."
+    }
+  ],
+  "passport": {
+    "stamp": "Evening Ledger",
+    "title": "Front page, late edition",
+    "line": "One town, one Tuesday. Fill it in as you go, or print it and fold it like a paper.",
+    "prompts": [
+      "Was the crook caught? Kops lost",
+      "Points on Main Street",
+      "Chickens across",
+      "Waves at the diner",
+      "Rescue time"
+    ]
+  },
+  "play_notes": [
+    "Kaboom! needs paddles. Every other chapter uses a joystick.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule on the front page."
+  ]
+}

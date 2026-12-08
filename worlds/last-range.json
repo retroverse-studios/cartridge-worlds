@@ -10,8 +10,10 @@
   "time": "About an hour",
   "cover": "range-cover",
   "aerial": "aerial-range",
-  "map": [22, 33],
-  "map_size": 500,
+  "map": [
+    13,
+    19
+  ],
   "cover_alt": "A painting: a lone rider at the edge of a red mesa at sunset, a railroad and a small train far below",
   "description": "Five Atari 2600 cartridges, played in order, tell the closing of the frontier: a cattle drive, a town, a gold train, a duel, and the same land from a biplane a generation later. An unofficial Cartridge World.",
   "shelf_line": "The closing of the frontier, from cattle drive to air show.",
@@ -95,16 +97,38 @@
   ],
   "handoffs_intro": "Nothing passes between the carts, so you carry the story yourself. Each result sets a switch or decides who plays the next chapter. Write them in the passport as you go.",
   "handoffs": [
-    {"from": "Stampede", "to": "Outlaw", "text": "Under 2,000 points on the drive and you rode into town broke and in a temper: your Outlaw switch goes on A, and your bullets vanish if you are shot first. Over 2,000, leave it on B."},
-    {"from": "Outlaw", "to": "Casey's Gold", "text": "With two players, whoever lost in town takes the conductor's job and plays the train. Alone, you play it either way, and if you scored under 5 at target practice, you ride the train with no pay at all."},
-    {"from": "Casey's Gold", "to": "Gunfight", "text": "Recover the gold in all three levels and you choose your side of the duel. Fail and the other player chooses. Alone, a clean run earns slow bullets in the duel: left switch on A."},
-    {"from": "Gunfight", "to": "Barnstorming", "text": "The winner keeps the watch and passes it down. The pilot is the winner's grandchild, so the player who lost the duel takes the stick."}
+    {
+      "from": "Stampede",
+      "to": "Outlaw",
+      "text": "Under 2,000 points on the drive and you rode into town broke and in a temper: your Outlaw switch goes on A, and your bullets vanish if you are shot first. Over 2,000, leave it on B."
+    },
+    {
+      "from": "Outlaw",
+      "to": "Casey's Gold",
+      "text": "With two players, whoever lost in town takes the conductor's job and plays the train. Alone, you play it either way, and if you scored under 5 at target practice, you ride the train with no pay at all."
+    },
+    {
+      "from": "Casey's Gold",
+      "to": "Gunfight",
+      "text": "Recover the gold in all three levels and you choose your side of the duel. Fail and the other player chooses. Alone, a clean run earns slow bullets in the duel: left switch on A."
+    },
+    {
+      "from": "Gunfight",
+      "to": "Barnstorming",
+      "text": "The winner keeps the watch and passes it down. The pilot is the winner's grandchild, so the player who lost the duel takes the stick."
+    }
   ],
   "passport": {
     "stamp": "Trail ledger",
     "title": "The silver watch",
     "line": "Fifty years, five owners. Fill it in as you go, or print it and keep it with the carts.",
-    "prompts": ["Points on the drive", "Who won in town, or the target score", "Levels where the gold got home", "Who won the duel, and the score", "Time to fly the barns"]
+    "prompts": [
+      "Points on the drive",
+      "Who won in town, or the target score",
+      "Levels where the gold got home",
+      "Who won the duel, and the score",
+      "Time to fly the barns"
+    ]
   },
   "play_notes": [
     "Two of the chapters are modern releases sold by their makers. Casey's Gold comes from Audacity Games. Gunfight was a 2001 cartridge from XYPE, sold through AtariAge. Follow the links to their makers' pages.",

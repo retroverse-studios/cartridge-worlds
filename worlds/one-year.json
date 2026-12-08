@@ -1,0 +1,116 @@
+{
+  "slug": "one-year",
+  "title": "One Year",
+  "domain": "one-year.retroverse.studio",
+  "accent": "#f2a65a",
+  "accent2": "#4f9d69",
+  "span": "1980 to 1983",
+  "players": "1–2",
+  "time": "About an hour",
+  "cover": "year-cover",
+  "aerial": "year-aerial",
+  "map": [
+    45,
+    83
+  ],
+  "cover_alt": "A painting: a small farm through four seasons, spring blossom, a summer lake, autumn barns and a frozen winter lake",
+  "description": "Four Atari 2600 cartridges, played in order, make one year on one farm: the spring orchard, the summer lake, the autumn air show and a winter on the ice. An unofficial Cartridge World.",
+  "shelf_line": "One farm across four seasons.",
+  "tagline": "Spring, summer, autumn, winter. Four carts, one farm, one year.",
+  "premise_title": "The almanac",
+  "premise": [
+    "This world has no war, no treasure and no villain. It is one year on one small farm. The farmer keeps an almanac on the kitchen shelf and writes down how each season went. That's the whole story.",
+    "Four Activision cartridges from 1980 to 1983 make the year. In spring something gets into the orchard. In summer there is the fishing derby at the lake, and in autumn the county air show over the barns. Winter is the lake again, frozen this time, and someone out on the floes.",
+    "The seasons are the plot, so the hand-offs are the weather. A good spring makes an easy summer, and a bad autumn makes for a hard winter."
+  ],
+  "thread": "<p><b>The almanac.</b> The farmer's book on the kitchen shelf. Every chapter ends with a line written in it, and the passport is its page for this year.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one year, and how each season goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "Spring: the orchard",
+      "cart": "Spider Fighter",
+      "link": "https://en.wikipedia.org/wiki/Spider_Fighter",
+      "designer": "Larry Miller",
+      "publisher": "Activision",
+      "year": 1983,
+      "controller": "Joystick",
+      "setup": "One game. Set both difficulty switches to A to begin, as the manual says.",
+      "art": "year-1",
+      "alt": "A painting: a farmer defends a blossoming orchard from giant spiders and wasps with a bug sprayer",
+      "blurb": "The fruit is coming in, and so are the bugs: spiders, spy pods and stingers after the oranges, then the grapes, then the strawberries. Keep the harvest on the trees. Whatever survives the spring gets written in the almanac."
+    },
+    {
+      "subtitle": "Summer: the derby",
+      "cart": "Fishing Derby",
+      "link": "https://en.wikipedia.org/wiki/Fishing_Derby",
+      "designer": "David Crane",
+      "publisher": "Activision",
+      "year": 1980,
+      "controller": "Joystick",
+      "setup": "Game 1 against the neighbour (the computer), or game 2 against a friend. Your difficulty switch is set by the orchard hand-off.",
+      "art": "year-2",
+      "alt": "A painting: two old fishermen on docks on either side of a summer lake, lines down into water full of fish",
+      "blurb": "The annual derby at the lake: you on one dock, the neighbour on the other, and a shark that takes whatever you're reeling in. First to 99 pounds wins, and gets to say so at the feed store for a year."
+    },
+    {
+      "subtitle": "Autumn: the air show",
+      "cart": "Barnstorming",
+      "link": "https://en.wikipedia.org/wiki/Barnstorming_(video_game)",
+      "designer": "Steve Cartwright",
+      "publisher": "Activision",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game number set by the derby hand-off. Difficulty switches on B.",
+      "art": "year-3",
+      "alt": "A painting: a red biplane flies through an open barn at a country fair in autumn, crowds and windmills around",
+      "blurb": "After the harvest the county holds a fair, and a pilot flies a biplane through the open barns while the geese get in the way. This year the farm's barn is on the course. Fly through every one before the band stops playing.",
+      "note": "Barnstorming also ends The Last Range. There it is the end of an era. Here it's just a good day out."
+    },
+    {
+      "subtitle": "Winter: the ice",
+      "cart": "Frostbite",
+      "link": "https://en.wikipedia.org/wiki/Frostbite_(video_game)",
+      "designer": "Steve Cartwright",
+      "publisher": "Activision",
+      "year": 1983,
+      "controller": "Joystick",
+      "setup": "Game 1, or game 3 (advanced, starting at level 5), set by the air show hand-off. Two players: game 2 or 4.",
+      "art": "year-4",
+      "alt": "A painting: a man in a parka on a frozen lake below snowy mountains",
+      "blurb": "The lake from the summer derby is frozen, and the ice is breaking into floes. Jump from floe to floe, build an igloo block by block, and get inside before the temperature hits zero. The year ends in the cold, as years do."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the weather yourself. Each season sets a switch or a game number in the next. Write them in the almanac as you go.",
+  "handoffs": [
+    {
+      "from": "Spider Fighter",
+      "to": "Fishing Derby",
+      "text": "Kept the orchard safe all the way to the strawberries? It was a good spring and you go to the derby rested: your switch on B, so fish bite near your bait. Didn't make it that far, switch on A, so they bite only when the bait is right under their nose."
+    },
+    {
+      "from": "Fishing Derby",
+      "to": "Barnstorming",
+      "text": "Won the derby and the fair puts you in the main show: game 3, Stunt Pilot. Lost, and you fly the opening act: game 1, Hedge Hopper."
+    },
+    {
+      "from": "Barnstorming",
+      "to": "Frostbite",
+      "text": "Flew every barn in under 40 seconds and you've got the reflexes for thin ice: game 3, starting at level 5. Slower than that, game 1."
+    }
+  ],
+  "passport": {
+    "stamp": "Almanac",
+    "title": "This year on the farm",
+    "line": "Four seasons, one page. Fill it in as you go, or print it and keep it on the kitchen shelf.",
+    "prompts": [
+      "How far the harvest got",
+      "Pounds landed, who won",
+      "Time through the barns",
+      "Igloos built"
+    ]
+  },
+  "play_notes": [
+    "Spider Fighter's manual tells you to set both difficulty switches to A to begin. What each switch changes is described differently in different copies of the manual, so check yours.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the almanac."
+  ]
+}

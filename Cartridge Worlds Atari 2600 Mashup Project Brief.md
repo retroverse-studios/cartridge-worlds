@@ -54,7 +54,16 @@ Three more worlds, proposed while planning the pages. Same rules: no licensed ca
 
 ### Which to build first
 
-First pass, decided Dec 9, 2026: **The Last Range**, **One Driver**, **The Long War** and **The Resort** get full pages. The others appear on the hub as coming soon.
+First pass, decided Dec 9, 2026: **The Last Range**, **One Driver**, **The Long War** and **The Resort**. The rest followed the same day, so all twelve worlds have pages.
+
+**Changes made while building (Dec 9, 2026), after checking every cart's manual:**
+
+- **The Ark Cycle** ends on Solaris, which can be won by finding the planet. The brief's guess that it has no ending was wrong, and the win is now the ending of the exodus.
+- **The Space Age** drops Solaris so it isn't used twice, and is three carts: Space Shuttle, Cosmic Commuter, Star Voyager.
+- **The Other Expeditions** drops Miner 2049er. Its 2600 version was licensed from Big Five Software, and the current rights are unclear. It is three Activision carts, ending on Pitfall II, which has a real ending.
+- **One Bad Day** runs Keystone Kapers, Kaboom!, Freeway, Pressure Cooker, Fire Fighter. Fire Fighter can be won, so it ends the day.
+- **The Cartridge Games** ends on Summer Games, which has a closing ceremony. The Decathlon medal marks are Activision's old patch scores.
+- **Rights still unconfirmed:** the Imagic titles (Activision is said to own them, without a firm source), Dark Chambers (based on John Palevich's Dandy, made under licence), Sneak 'n Peek (US Games), and Summer Games (Epyx Games LLC claims the Epyx catalogue).
 
 - **The Last Range** is the most developed and has the clearest arc.
 - **One Driver** and **The Long War** both end on a cart that already feels like an ending, so they need the least invention.

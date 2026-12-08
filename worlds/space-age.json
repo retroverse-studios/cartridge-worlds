@@ -1,0 +1,98 @@
+{
+  "slug": "space-age",
+  "title": "The Space Age",
+  "domain": "space-age.retroverse.studio",
+  "accent": "#7fb2ff",
+  "accent2": "#ff7a3c",
+  "span": "1982 to 1985",
+  "players": "1",
+  "time": "About ninety minutes",
+  "cover": "space-cover",
+  "aerial": "space-aerial",
+  "map": [
+    62,
+    15
+  ],
+  "cover_alt": "A painting: a space shuttle lifts off at dawn in a pillar of fire, the moon and stars above",
+  "description": "Three Atari 2600 cartridges, played in order, make one space age: the first shuttle flight, the colonies that follow and the frontier beyond. An unofficial Cartridge World.",
+  "shelf_line": "From the launch pad to the edge of the galaxy.",
+  "tagline": "The launch, the commute and the frontier. Three carts, one space age.",
+  "premise_title": "Flight 101",
+  "premise": [
+    "In 1983 Activision made a cartridge that turned the whole 2600 console into a shuttle cockpit. Every switch on the front became an engine, a door or a countdown, and the box came with overlays to stick on. It is still one of the strangest and most earnest things anyone made for the machine.",
+    "This world starts there, with the first real flight, and moves forward. A generation later the colonies run commuter buses between their domes. A generation after that, someone has to stand at the edge of known space and keep it open.",
+    "Three cartridges, each a little further out. The same callsign flies all three."
+  ],
+  "thread": "<p><b>Flight 101.</b> Space Shuttle calls its full mission STS 101. The number sticks. It is painted on the commuter bus, and it is the call sign of the last starship in Star Voyager.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one space age, and how each flight goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "Launch",
+      "cart": "Space Shuttle: A Journey Into Space",
+      "link": "https://en.wikipedia.org/wiki/Space_Shuttle:_A_Journey_into_Space",
+      "designer": "Steve Kitchen (now Jessica Stevens)",
+      "publisher": "Activision",
+      "year": 1983,
+      "controller": "Joystick and every console switch",
+      "setup": "Flight 3, STS 101, the full mission. Learn the switches on flight 2 first if you need to. The switches are the cockpit, so read the manual.",
+      "art": "space-1",
+      "alt": "A painting: a space shuttle in orbit above the blue earth, cargo doors open, docking with a satellite",
+      "blurb": "Countdown, ignition, orbit. Dock with the satellite as many times as your fuel allows, then bring the shuttle home to Edwards. The console is the cockpit: the difficulty switches are the backup engines and the cargo doors. Land safely and Mission Control gives you a rating."
+    },
+    {
+      "subtitle": "The colonies",
+      "cart": "Cosmic Commuter",
+      "link": "https://en.wikipedia.org/wiki/Cosmic_Commuter",
+      "designer": "John Van Ryzin",
+      "publisher": "Activision",
+      "year": 1985,
+      "controller": "Joystick",
+      "setup": "Level 1 or 2, set by the launch hand-off. The difficulty switches are not used.",
+      "art": "space-2",
+      "alt": "A painting: a hover bus travels an elevated highway between gleaming domed colony cities on an alien planet",
+      "blurb": "A generation on, space is ordinary. Flight 101 is a bus route now, carrying commuters between the domes and dodging traffic in the sky. Pick up everyone at every stop and the fares double. It's a working life, and every route gets harder."
+    },
+    {
+      "subtitle": "The frontier",
+      "cart": "Star Voyager",
+      "link": "https://en.wikipedia.org/wiki/Star_Voyager_(Atari_2600)",
+      "designer": "Bob Smith",
+      "publisher": "Imagic",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "The one-player game. Both difficulty switches set by the colonies hand-off.",
+      "art": "space-3",
+      "alt": "A painting: a lone astronaut on a red alien world beneath a huge glowing planet",
+      "blurb": "Out past the last colony, the frontier is held by star portals, and something called Zakor wants them closed. Flight 101 is a warship now. Fly through seven portals and save the Capital Starport, and the fleet gives you a rank to end the age on.",
+      "note": "Star Voyager came out in 1982, three years before Cosmic Commuter, but this world plays it last. The order here follows the story, not the release dates."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the flight number yourself. Each result sets a level or a switch in the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {
+      "from": "Space Shuttle",
+      "to": "Cosmic Commuter",
+      "text": "Rated Pilot or Commander on landing? The colonies were built fast on your work: start at level 2, the busy routes. Mission Specialist or below, or no landing, start at level 1."
+    },
+    {
+      "from": "Cosmic Commuter",
+      "to": "Star Voyager",
+      "text": "Finished three routes or more? You were the fleet's best driver, and they give you lasers: right switch on A. Fewer, and you get photon torpedoes: right switch on B. Leave the left switch on A, normal speed, either way."
+    }
+  ],
+  "passport": {
+    "stamp": "Mission log",
+    "title": "Flight 101",
+    "line": "Three generations, one number. Fill it in as you go, or print it and pin it next to the cartridges.",
+    "prompts": [
+      "Dockings, fuel left, rating",
+      "Routes finished",
+      "Portals passed, final rank"
+    ]
+  },
+  "play_notes": [
+    "Space Shuttle uses every switch on the console as a cockpit control, and its box came with overlays to stick over them. Have the manual open the first time you fly.",
+    "Cosmic Commuter is one of Activision's rarer carts. If you can't find it, fly straight from the launch to the frontier.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
+  ]
+}

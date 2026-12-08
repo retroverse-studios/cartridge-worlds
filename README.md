@@ -30,10 +30,18 @@ Then commit here, and commit and push each changed `build/<slug>/` repo.
 
 | World | Repo | Status |
 | --- | --- | --- |
-| One Driver | `one-driver` | live |
-| The Long War | `long-war` | live |
-| The Resort | `the-resort` | live |
 | The Last Range | `last-range` | built, private until the Gunfight and Casey's Gold authors agree |
+| One Driver | `one-driver` | live |
+| The Space Age | `space-age` | live |
+| The Long War | `long-war` | live |
+| The Chalice Kingdom | `chalice-kingdom` | live |
+| The Other Expeditions | `other-expeditions` | live |
+| The Resort | `the-resort` | live |
+| The Ark Cycle | `ark-cycle` | live |
+| Lights Out | `lights-out` | live |
+| One Year | `one-year` | live |
+| One Bad Day | `one-bad-day` | live |
+| The Cartridge Games | `cartridge-games` | live |
 
 ## Licence
 

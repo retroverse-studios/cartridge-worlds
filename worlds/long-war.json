@@ -9,7 +9,10 @@
   "time": "About an hour",
   "cover": "war-cover",
   "aerial": "aerial-war",
-  "map": [79, 34],
+  "map": [
+    87,
+    19
+  ],
   "cover_alt": "A painting: a soldier with a radio headset kneels on a hillside at dusk while jets and smoke fill the sky behind him",
   "description": "Five Atari 2600 cartridges, played in order, tell one war from a border skirmish to the last night. An unofficial Cartridge World.",
   "shelf_line": "One war, from a border skirmish to the last night.",
@@ -92,16 +95,38 @@
   ],
   "handoffs_intro": "Nothing passes between the carts, so you carry the war yourself. Each result sets a game number or a difficulty switch in the next chapter. Write them in the passport as you go.",
   "handoffs": [
-    {"from": "Combat", "to": "Air-Sea Battle", "text": "The winner is Wren. If Wren won by five hits or more, the border collapsed in your favour: play game 3. If it was closer, the harbour is cluttered with wreckage: play game 6, the same fight with obstacles in the air."},
-    {"from": "Air-Sea Battle", "to": "River Raid", "text": "If Wren finished ahead of the computer, the harbour held and the engineers had time: set the difficulty switches to B, so missiles can be steered. If the computer won, set them to A. Your missiles fly straight."},
-    {"from": "River Raid", "to": "Chopper Command", "text": "Got past 10,000 points on the river? Command noticed. Play game 3, Commander. Under 10,000, play game 1, Cadet."},
-    {"from": "Chopper Command", "to": "Missile Command", "text": "If Wren scored 10,000 or more over the convoy, the base got its supplies: leave the left switch on B. Under 10,000, the shipment never came. Set it to A, and your missiles fly slower."}
+    {
+      "from": "Combat",
+      "to": "Air-Sea Battle",
+      "text": "The winner is Wren. If Wren won by five hits or more, the border collapsed in your favour: play game 3. If it was closer, the harbour is cluttered with wreckage: play game 6, the same fight with obstacles in the air."
+    },
+    {
+      "from": "Air-Sea Battle",
+      "to": "River Raid",
+      "text": "If Wren finished ahead of the computer, the harbour held and the engineers had time: set the difficulty switches to B, so missiles can be steered. If the computer won, set them to A. Your missiles fly straight."
+    },
+    {
+      "from": "River Raid",
+      "to": "Chopper Command",
+      "text": "Got past 10,000 points on the river? Command noticed. Play game 3, Commander. Under 10,000, play game 1, Cadet."
+    },
+    {
+      "from": "Chopper Command",
+      "to": "Missile Command",
+      "text": "If Wren scored 10,000 or more over the convoy, the base got its supplies: leave the left switch on B. Under 10,000, the shipment never came. Set it to A, and your missiles fly slower."
+    }
   ],
   "passport": {
     "stamp": "Service record",
     "title": "Callsign Wren",
     "line": "One war, five postings. Fill it in as you go, or print it and keep it with the carts.",
-    "prompts": ["Who won the border, and by how much", "Wren's score against the computer", "Points on the river", "Points over the convoy", "The wave the last town fell on"]
+    "prompts": [
+      "Who won the border, and by how much",
+      "Wren's score against the computer",
+      "Points on the river",
+      "Points over the convoy",
+      "The wave the last town fell on"
+    ]
   },
   "play_notes": [
     "Chapter 1 needs two players, since Combat has no computer opponent. After that the war is one player's, or two taking turns in the carts that allow it.",

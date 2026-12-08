@@ -1,0 +1,117 @@
+{
+  "slug": "lights-out",
+  "title": "Lights Out",
+  "domain": "lights-out.retroverse.studio",
+  "accent": "#f4e9a0",
+  "accent2": "#e05a3a",
+  "span": "1980 to 1982",
+  "players": "1–2",
+  "time": "About an hour",
+  "cover": "lights-cover",
+  "aerial": "lights-aerial",
+  "map": [
+    20,
+    84
+  ],
+  "cover_alt": "A painting: almost total darkness, a pair of glowing eyes and a single lit match casting a small circle of warm light",
+  "description": "Four Atari 2600 cartridges, played in order, make one night when the lights went out. All you can see is eyes, posts and a small lit square. An unofficial Cartridge World.",
+  "shelf_line": "The night the lights went out, and all you could see was eyes.",
+  "tagline": "One night the lights went out everywhere. All you could see was posts, eyes and a small lit square.",
+  "premise_title": "The night of the blackout",
+  "premise": [
+    "This world is held together by a trick of the hardware, not by a genre. The 2600 couldn't draw much on one screen. Some of its best designers made a virtue of that and drew almost nothing: a road that is only its posts, a house that is only your eyes and a match, catacombs where you see a few steps around you and no further.",
+    "Lights Out puts those carts on one night. The power fails while you are driving home. You end up in an old house, then under a castle, and at the end in a dark house full of children who think the blackout is the best game ever.",
+    "Play it with the room lights off. That's the only real rule."
+  ],
+  "thread": "<p><b>One small light.</b> A pair of headlights, a match, a glowing square of lantern, a flashlight. In every chapter you carry exactly one light, and it never shows you enough.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one night, and how each chapter goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The road",
+      "cart": "Night Driver",
+      "link": "https://en.wikipedia.org/wiki/Night_Driver_(video_game)",
+      "designer": "Rob Fulop",
+      "publisher": "Atari",
+      "year": 1980,
+      "controller": "Paddle",
+      "setup": "Game 1, the timed novice road: ninety seconds. Left difficulty switch on B, so oncoming cars honk first.",
+      "art": "lights-1",
+      "alt": "A painting: a dark car on a moonlit country road, its headlights the only light",
+      "blurb": "The town behind you goes dark all at once. No streetlights, no farmhouse windows, nothing but the white posts at the edge of the road in your headlights. Drive for ninety seconds and see how far you get before the car gives out."
+    },
+    {
+      "subtitle": "The house",
+      "cart": "Haunted House",
+      "link": "https://en.wikipedia.org/wiki/Haunted_House_(video_game)",
+      "designer": "James Andreasen",
+      "publisher": "Atari",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 2, the dark house. Left difficulty switch set by the road hand-off.",
+      "art": "lights-2",
+      "alt": "A painting: a dark hallway in an old house, a figure standing in the lit doorway at the far end",
+      "blurb": "The car stops outside an old house on a hill. Inside, all anyone can see of you is your eyes. You have a box of matches, and each one lights a small circle for a moment. Something else in the house can see in the dark."
+    },
+    {
+      "subtitle": "The catacombs",
+      "cart": "Adventure",
+      "link": "https://en.wikipedia.org/wiki/Adventure_(1980_video_game)",
+      "designer": "Warren Robinett",
+      "publisher": "Atari",
+      "year": 1980,
+      "controller": "Joystick",
+      "setup": "Level 2. Head for the catacombs inside the black castle, where you can only see a little way around you. Difficulty switches set by the house hand-off.",
+      "art": "lights-3",
+      "alt": "A painting: a small knight holds up a faint lantern in black catacombs, shapes moving beyond the light",
+      "blurb": "A stair in the cellar goes down further than any cellar should, and comes out in the catacombs under a castle. Down here your light is a small square that shows a few steps of wall. Find what is hidden there and get out."
+    },
+    {
+      "subtitle": "The game",
+      "cart": "Sneak 'n Peek",
+      "link": "https://atariage.com/software_page.php?SoftwareLabelID=445",
+      "designer": "Paul Willson",
+      "publisher": "U.S. Games",
+      "year": 1982,
+      "controller": "Joysticks",
+      "setup": "Game 1 against the computer, or game 2 for two players taking turns. Difficulty switches set by the catacombs hand-off.",
+      "art": "lights-4",
+      "alt": "A painting: children play hide and seek at night in a dark house, one searching with a flashlight",
+      "blurb": "Dawn is still hours off, and you come up in a house full of children who think the blackout is the best thing that ever happened. Nobody can see anything, so they play hide and seek. Nobody is scared in this chapter.",
+      "note": "This is the lightest cart in the world, on purpose. After three chapters of things in the dark, the night ends with a game."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the night yourself. Each result sets a switch in the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {
+      "from": "Night Driver",
+      "to": "Haunted House",
+      "text": "Score high on the road and you arrive with the storm still going: left switch on B, so lightning flashes light the rooms. Score low and the storm has passed. Left switch on A: no lightning, feel your way."
+    },
+    {
+      "from": "Haunted House",
+      "to": "Adventure",
+      "text": "Got the urn out of the house? You go down with your nerve intact: both switches on B. Didn't? The left switch goes on A, and the dragons don't hesitate before they bite."
+    },
+    {
+      "from": "Adventure",
+      "to": "Sneak 'n Peek",
+      "text": "Brought the chalice home from under the castle and the children let you hide in the good spots: your switch on B, big hiding places. Didn't, and they put you on A, small hiding places you have to back into just so."
+    }
+  ],
+  "passport": {
+    "stamp": "Blackout",
+    "title": "One night, one light",
+    "line": "Four places in the dark. Fill it in as you go, or print it and read it by flashlight.",
+    "prompts": [
+      "Score on the road",
+      "Urn pieces found, matches used",
+      "Did you bring the chalice home?",
+      "Best hiding time"
+    ]
+  },
+  "play_notes": [
+    "Night Driver uses a paddle, not a joystick. Every other chapter uses joysticks.",
+    "Haunted House and Adventure also appear in The Chalice Kingdom. Here they are played for their darkness, not their story.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
+  ]
+}

@@ -17,7 +17,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 ART = ROOT / "art-src"
-W, H = 1600, 900
+W, H = 1800, 1100
 
 
 def blob(size: int, seed: int, rough: float = 0.18) -> Image.Image:
@@ -58,7 +58,7 @@ def main():
     sea.paste(Image.new("RGB", (W, H), (72, 72, 232)), (0, 0), rings.filter(ImageFilter.GaussianBlur(1.2)))
 
     for i, w in enumerate(worlds):
-        size = w.get("map_size", 470)
+        size = w.get("map_size", 330)
         x, y = w["map"]
         cx, cy = x / 100 * W, y / 100 * H
         land = Image.open(ART / f"{w['aerial']}.png").convert("RGB")

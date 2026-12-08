@@ -1,0 +1,136 @@
+{
+  "slug": "ark-cycle",
+  "title": "The Ark Cycle",
+  "domain": "ark-cycle.retroverse.studio",
+  "accent": "#5ec8f0",
+  "accent2": "#e0a030",
+  "span": "1982 to 1986",
+  "players": "1–2",
+  "time": "About two hours",
+  "cover": "ark-cover",
+  "aerial": "ark-aerial",
+  "map": [
+    84,
+    50
+  ],
+  "cover_alt": "A painting: a silver starship rises out of a stormy sea as a golden domed city sinks beneath the waves",
+  "description": "Five Atari 2600 cartridges, played in order, tell one exodus: a city falls, one ship gets out, the galaxy is hostile, and somewhere there is a planet called Solaris. An unofficial Cartridge World.",
+  "shelf_line": "A city falls, one ship gets out, and somewhere there is a home.",
+  "tagline": "A city falls into the sea. One small ship gets out. The rest is the long way home.",
+  "premise_title": "The saga continues",
+  "premise": [
+    "In 1982 Imagic put a small promise in the manual for Atlantis. When the city finally falls, a ship streaks away into space, and the manual asks whether the Cosmic Ark could repopulate the city. The answer was another cartridge. Cosmic Ark is that ship.",
+    "This world takes that real link between two carts and keeps going. The Ark carries what is left of Atlantis out into a galaxy that wants it dead. It fights its way through a demon world and a war with the Krylons, and at the end it looks for the one planet that might take it in.",
+    "Most of these carts cannot be won. The city always falls, and the Ark always runs out of fuel. The last one can. Solaris is the only cart in the cycle with somewhere to arrive."
+  ],
+  "thread": "<p><b>The shuttle that gets away.</b> Atlantis ends with a small ship escaping, and Cosmic Ark ends the same way. That shuttle is the thread. Every chapter starts with whoever was on it.</p>",
+  "chapters_intro": "Each cart stands alone. Played in this order, they make one exodus, and how each chapter goes sets up the next.",
+  "chapters": [
+    {
+      "subtitle": "The fall",
+      "cart": "Atlantis",
+      "link": "https://en.wikipedia.org/wiki/Atlantis_(video_game)",
+      "designer": "Dennis Koble",
+      "publisher": "Imagic",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 1. Two players: game 3, one on each sentry post. The difficulty switches do nothing here.",
+      "art": "ark-1",
+      "alt": "A painting: a golden domed city on the sea floor fires beams at alien ships diving through the water",
+      "blurb": "The city under the sea has three guns and seven buildings, and the Gorgon ships keep coming, faster every wave. You can't save Atlantis. You can only decide how long it lasts. When the last building goes, watch for the ship that gets out.",
+      "note": "The escaping ship is in the game, and Imagic's own manual points at Cosmic Ark. This is the one link in the cycle that was there from the start."
+    },
+    {
+      "subtitle": "The ark",
+      "cart": "Cosmic Ark",
+      "link": "https://en.wikipedia.org/wiki/Cosmic_Ark",
+      "designer": "Rob Fulop",
+      "publisher": "Imagic",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 1, or game 2 for the meteor-only run. Two players: game 3. Left difficulty switch set by the fall hand-off.",
+      "art": "ark-2",
+      "alt": "A painting: a flying saucer beams light down onto a desert planet",
+      "blurb": "The survivors of Atlantis take the Ark from world to world, beaming up two of every creature they find, while meteors come in from four sides. Fuel only goes so far. When it runs out, the shuttle launches one last time."
+    },
+    {
+      "subtitle": "The demon world",
+      "cart": "Demon Attack",
+      "link": "https://en.wikipedia.org/wiki/Demon_Attack",
+      "designer": "Rob Fulop",
+      "publisher": "Imagic",
+      "year": 1982,
+      "controller": "Joystick",
+      "setup": "Game 1, or game 3 with tracer shots, set by the ark hand-off. Left difficulty switch also set there. Two players working together: game 9.",
+      "art": "ark-3",
+      "alt": "A painting: a winged demon swoops low over an ice planet toward small cannons below",
+      "blurb": "The shuttle comes down on the ice planet Krybor to refuel, and the sky fills with winged demons. Each wave splits and dives. Hold the line until the tanks are full."
+    },
+    {
+      "subtitle": "The war",
+      "cart": "Star Raiders",
+      "link": "https://en.wikipedia.org/wiki/Star_Raiders",
+      "designer": "Doug Neubauer and Carla Meninsky",
+      "publisher": "Atari",
+      "year": 1982,
+      "controller": "Joystick and Video Touch Pad",
+      "setup": "Level 10 or 20, set by the demon world hand-off. Both difficulty switches on B: attack computer and shields on.",
+      "art": "ark-4",
+      "alt": "A painting: the view from a starfighter cockpit, a targeting sight and alien saucers ahead in deep space",
+      "blurb": "Beyond Krybor the galaxy is at war, and the Krylon fleet holds every sector between the shuttle and anywhere safe. Map, warp, fight, dock at a starbase and go again. At the end the fleet's computer gives you a rank."
+    },
+    {
+      "subtitle": "Landfall",
+      "cart": "Solaris",
+      "link": "https://en.wikipedia.org/wiki/Solaris_(video_game)",
+      "designer": "Doug Neubauer",
+      "publisher": "Atari",
+      "year": 1986,
+      "controller": "Joystick (a second in the right port opens the scanner)",
+      "setup": "One game. Plug a second joystick into the right port if the war hand-off earned it.",
+      "art": "ark-5",
+      "alt": "A painting: a small starship flies low over a crystal planet toward a vast spiral galaxy",
+      "blurb": "Somewhere in the galaxy there is a planet called Solaris, the only one that blinks on the map. Pioneers went looking for it once and never came back. The shuttle has come a long way. Find Solaris and the cycle ends with a home.",
+      "note": "Solaris is the only cart in this world you can win. Every chapter before it ends in loss, so this one gets to end the story."
+    }
+  ],
+  "handoffs_intro": "Nothing passes between the carts, so you carry the survivors yourself. Each result sets a switch or a game number in the next chapter. Write them in the passport as you go.",
+  "handoffs": [
+    {
+      "from": "Atlantis",
+      "to": "Cosmic Ark",
+      "text": "Held Atlantis past 50,000 points? Enough people got out to fill a small ark: left switch on B, the narrow ark. Under 50,000, the Ark launched half empty and wide open: left switch on A, harder to defend."
+    },
+    {
+      "from": "Cosmic Ark",
+      "to": "Demon Attack",
+      "text": "Reached five planets or more and the shuttle arrives armed: play game 3, tracer shots you can steer, with the left switch on B. Fewer than five, play game 1 with the left switch on A. The demons are aggressive."
+    },
+    {
+      "from": "Demon Attack",
+      "to": "Star Raiders",
+      "text": "Cleared ten waves or more on Krybor? You join the fleet at level 20. Fewer, and you start at level 10 with twenty fewer ships to hunt."
+    },
+    {
+      "from": "Star Raiders",
+      "to": "Solaris",
+      "text": "If the fleet ranked you Star or higher, take a second joystick: plug it into the right port so you can open the scanner whenever you like. Lower ranks fly Solaris with one stick."
+    }
+  ],
+  "passport": {
+    "stamp": "Ark manifest",
+    "title": "The shuttle's log",
+    "line": "One city, one ship, five landfalls. Fill it in as you go, or print it and keep it with the carts.",
+    "prompts": [
+      "Points before the city fell",
+      "Planets reached",
+      "Waves cleared on Krybor",
+      "Rank from the fleet",
+      "Did you find Solaris?"
+    ]
+  },
+  "play_notes": [
+    "Star Raiders needs the Video Touch Pad, the keypad that came in its box, in the right port, with a joystick in the left. Without one, play the war with a friend reading the map, or skip ahead to Solaris.",
+    "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
+  ]
+}

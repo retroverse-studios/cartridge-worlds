@@ -2,15 +2,23 @@
   "order": [
     "last-range",
     "one-driver",
+    "space-age",
     "long-war",
-    "the-resort"
+    "chalice-kingdom",
+    "other-expeditions",
+    "the-resort",
+    "ark-cycle",
+    "lights-out",
+    "one-year",
+    "one-bad-day",
+    "cartridge-games"
   ],
   "description": "Existing Atari 2600 cartridges, played in a new order, tell stories nobody wrote. An unofficial fan project by RetroVerse Studios.",
   "lede": "Existing Atari 2600 cartridges, played in a new order, tell stories nobody wrote. Pick a land on the map.",
-  "map_alt": "A painted map: islands in a blue ocean, each one a different world. A red desert of mesas and railroad, green country with a racetrack, a burning coast with warships, and a tropical resort island. Clouds hide the worlds still to come, and a dark trench in the sea marks The Deep Six.",
+  "map_alt": "A painted map: twelve islands in a blue ocean among clouds, each one a different world: desert mesas, green racing country, a rocket base, a burning coast, a dark kingdom, a jungle, a resort, a sunken city, a lightless island, a farm in four seasons, a small town and a games island. A dark trench in the sea with sonar rings marks The Deep Six.",
   "deep_six_map": [
-    27,
-    86
+    31,
+    68
   ],
   "intro": [
     "In 1982 a few Atari boxes came with a comic called Atari Force. It took games that had nothing to do with each other and told you they were all one universe. Nobody changed the games. The comic changed how you saw them.",
@@ -34,61 +42,8 @@
       "text": "Flicker, blocky people, black screens and games that never end get a reason in the story instead of an apology. Missile Command cannot be won, so in a war story it is the last chapter."
     }
   ],
-  "shelf_line": "Three worlds are open, and The Last Range opens once its homebrew authors say yes. The rest are still in the fog and arrive one at a time.",
-  "soon": [
-    {
-      "title": "The Ark Cycle",
-      "line": "A city falls, one ship gets out, and the galaxy is hostile.",
-      "map": [
-        84,
-        72
-      ]
-    },
-    {
-      "title": "The Chalice Kingdom",
-      "line": "One kingdom across generations, and what lies under the manor.",
-      "map": [
-        10,
-        58
-      ]
-    },
-    {
-      "title": "Lights Out",
-      "line": "A world where the lights went out and all you see is eyes.",
-      "map": [
-        64,
-        52
-      ]
-    },
-    {
-      "title": "The Other Expeditions",
-      "line": "The parties that went down before The Deep Six.",
-      "map": [
-        9,
-        93
-      ]
-    },
-    {
-      "title": "The Space Age",
-      "line": "From the launch pad to the edge of the galaxy.",
-      "map": [
-        90,
-        10
-      ]
-    },
-    {
-      "title": "One Bad Day",
-      "line": "A single town on a single day, told as a front page."
-    },
-    {
-      "title": "The Cartridge Games",
-      "line": "An Olympiad of invented nations and a medal table you fill in."
-    },
-    {
-      "title": "One Year",
-      "line": "One farm across four seasons."
-    }
-  ],
+  "shelf_line": "Eleven worlds are open. The Last Range opens once its homebrew authors say yes.",
+  "soon": [],
   "origin": [
     "Cartridge Worlds grew out of The Deep Six, the studio's first try at a story told by play order. It is six original carts, each a plain 4K game in the style of 1980, and the numbered order makes one trip down through the world and out the far side.",
     "Honestly, the games themselves came out a little basic. The idea worked better than the carts did. These pages take the same idea and use the deep shelf of games that already exist, many of them better than anything we could fit in 4K."

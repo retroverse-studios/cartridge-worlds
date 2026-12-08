@@ -9,7 +9,10 @@
   "time": "About an hour",
   "cover": "resort-cover",
   "aerial": "aerial-resort",
-  "map": [47, 70],
+  "map": [
+    57,
+    49
+  ],
   "cover_alt": "A painting: a white modernist resort hotel on a tropical island with a turquoise pool, palm trees and a bay beyond",
   "description": "Five Atari 2600 sports cartridges, played in order, make one week at an island resort, from the morning tennis court to fight night on the lawn. An unofficial Cartridge World.",
   "shelf_line": "A week at an island resort, one sport a day.",
@@ -92,16 +95,38 @@
   ],
   "handoffs_intro": "Each day's result sets something for the next one. With two guests, each sets their own switch: the left switch belongs to the left player, the right switch to the right.",
   "handoffs": [
-    {"from": "Tennis", "to": "Home Run", "text": "Lost the set? You are sunburnt and stiff, and everything moves slower: put your Home Run switch on A. Won it, leave it on B."},
-    {"from": "Home Run", "to": "Bowling", "text": "Win the ball game and the house pro teaches you the hook: bowl the curve ball, game 1 or 2. Lose or tie, and you bowl it straight, game 5 or 6."},
-    {"from": "Bowling", "to": "Golf", "text": "Bowled over 150? You are on form, so the greenkeeper cuts the cups small: Golf switch on A. Under 150, switch on B, with the big cup and a ball that stops at the rough."},
-    {"from": "Golf", "to": "Boxing", "text": "Finish within five of par and you go into the ring fresh, switch on B. More than five over and you spent the afternoon at the bar: switch on A, and your boxer is slower."}
+    {
+      "from": "Tennis",
+      "to": "Home Run",
+      "text": "Lost the set? You are sunburnt and stiff, and everything moves slower: put your Home Run switch on A. Won it, leave it on B."
+    },
+    {
+      "from": "Home Run",
+      "to": "Bowling",
+      "text": "Win the ball game and the house pro teaches you the hook: bowl the curve ball, game 1 or 2. Lose or tie, and you bowl it straight, game 5 or 6."
+    },
+    {
+      "from": "Bowling",
+      "to": "Golf",
+      "text": "Bowled over 150? You are on form, so the greenkeeper cuts the cups small: Golf switch on A. Under 150, switch on B, with the big cup and a ball that stops at the rough."
+    },
+    {
+      "from": "Golf",
+      "to": "Boxing",
+      "text": "Finish within five of par and you go into the ring fresh, switch on B. More than five over and you spent the afternoon at the bar: switch on A, and your boxer is slower."
+    }
   ],
   "passport": {
     "stamp": "Halcyon Key",
     "title": "Scorecard, room 2600",
     "line": "One week, five events. Fill it in as you go, or print it and hand it in at the front desk.",
-    "prompts": ["Games won in the set", "Final score, nine innings", "Ten-frame total", "Strokes over nine holes", "Points, or the knockout"]
+    "prompts": [
+      "Games won in the set",
+      "Final score, nine innings",
+      "Ten-frame total",
+      "Strokes over nine holes",
+      "Points, or the knockout"
+    ]
   },
   "play_notes": [
     "In one-player Home Run, you play with the joystick in the right port. Every other chapter uses the left joystick for one player.",
