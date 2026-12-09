@@ -1,0 +1,63 @@
+name: Suggest a world
+description: Put existing Atari 2600 cartridges in an order that tells a story.
+title: "World: "
+labels: ["world suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a world. Every suggestion is read. The ones that are approved get a page of their own on https://worlds.retroverse.studio, with original paintings, and credit to you.
+
+        **The cartridge rule.** Every cart has to be a real 2600 cartridge that runs on an unmodified console. No ARM chip or other modern processor can do the work. Bank switching, and helper chips from the period like the DPC in Pitfall II, are fine. No games based on films, TV or comics. No arcade ports licensed from another company. Any year is fine, homebrew included.
+  - type: input
+    id: title
+    attributes:
+      label: World name
+      description: A working title is fine.
+      placeholder: The Long War
+    validations:
+      required: true
+  - type: textarea
+    id: carts
+    attributes:
+      label: The carts, in story order
+      description: One per line, with the publisher and year if you know them. Three to six carts works best.
+      placeholder: |
+        1. Combat (Atari, 1977)
+        2. Air-Sea Battle (Atari, 1977)
+        3. River Raid (Activision, 1982)
+    validations:
+      required: true
+  - type: textarea
+    id: premise
+    attributes:
+      label: The story
+      description: What world do these carts make together? A few sentences is plenty.
+    validations:
+      required: true
+  - type: textarea
+    id: thread
+    attributes:
+      label: The thread
+      description: Optional. A character, object or place that shows up in every chapter.
+  - type: textarea
+    id: handoffs
+    attributes:
+      label: The hand-offs
+      description: Optional. How a result in one cart sets up the next, for example "lost three jets? Set the left difficulty switch to A."
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?
+      description: A name or handle for the page. Leave blank to use your GitHub name.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send it
+      options:
+        - label: Every cart is a real 2600 cartridge that follows the cartridge rule above.
+          required: true
+        - label: I haven't included any links to ROMs or downloads.
+          required: true
+        - label: RetroVerse Studios may write and illustrate a page from this idea, credited to me, under CC BY-NC 4.0.
+          required: true

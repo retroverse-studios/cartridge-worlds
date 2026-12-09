@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask for a change or removal
+    url: https://github.com/retroverse-studios/cartridge-worlds/issues/new
+    about: Rights holders and authors, open a plain issue and say what you'd like changed.

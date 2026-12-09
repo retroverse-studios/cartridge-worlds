@@ -68,5 +68,13 @@
       "link": "https://en.wikipedia.org/wiki/Swordquest",
       "text": "Atari's Swordquest series ran a story across several cartridges, with comics in the box and clues hidden between the game and the page. It showed that the box, the paper and the game can be one experience."
     }
-  ]
+  ],
+  "rule": [
+    "Every cart in every world is a real Atari 2600 cartridge that runs on an unmodified console, the way it shipped.",
+    "No ARM chip or other modern processor does the work. Bank switching is fine, and so are helper chips from the period, like the DPC in Pitfall II. A cart that uses the 2600 as a screen for a faster processor is a different machine, however good it is.",
+    "No games based on films, TV or comics, and no arcade ports licensed from another company. An arcade game ported by the company that made it, like Missile Command, is fine.",
+    "Any year is fine, homebrew included, as long as the cart follows the rule and its maker is credited and linked."
+  ],
+  "community": [],
+  "community_intro": "You have a shelf too. Put three to six carts in an order that tells a story, and suggest it as a world. Approved suggestions get a page of their own, with original paintings, credited to you."
 }

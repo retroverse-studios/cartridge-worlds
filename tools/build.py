@@ -89,7 +89,7 @@ def world_page(w: dict, out: Path):
 <main id="main">
 <section class="cover" id="top"><div class="wrap">
   <div>
-    <p class="over">A Cartridge World · {len(w['chapters'])} cartridges · {E(w['span'])}</p>
+    <p class="over">{'A community world, suggested by ' + E(w['community_by']) if w.get('community_by') else 'A Cartridge World'} · {len(w['chapters'])} cartridges · {E(w['span'])}</p>
     <h1>{E(w['title'])}</h1>
     <p class="lede">{E(w['tagline'])}</p>
     <div class="facts">
@@ -264,6 +264,12 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
     for s in hub["soon"]:
         shelf.append(f'<div class="soon"><div class="blank">In the fog</div><h3>{E(s["title"])}</h3><p>{E(s["line"])}</p></div>')
 
+    comm = []
+    for slug in hub.get("community", []):
+        w = json.loads((ROOT / "worlds" / f"{slug}.json").read_text())
+        jpg(w["cover"], a / f"cover-{slug}.jpg", 420, 80)
+        comm.append(f'<a href="https://{w["domain"]}/"><img src="assets/cover-{slug}.jpg" width="420" height="540" loading="lazy" alt="{E(w["cover_alt"])}"><h3>{E(w["title"])}</h3><p>{E(w["shelf_line"])} Suggested by {E(w["community_by"])}.</p></a>')
+    community = f'<div class="shelf">{"".join(comm)}</div>' if comm else '<p>No community worlds yet. The first one could be yours.</p>'
     devices = "".join(f'<div><p class="over">{E(d["n"])}</p><h3>{E(d["title"])}</h3><p>{d["text"]}</p></div>' for d in hub["devices"])
     intro = "".join(f"<p>{p}</p>" for p in hub["intro"])
     origin = "".join(f"<p>{p}</p>" for p in hub["origin"])
@@ -273,7 +279,7 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
              f"""<a class="skip" href="#main">Skip to the page</a>
 <header class="bar"><div class="wrap">
   <a class="brand" href="./">Cartridge Worlds</a>
-  <nav><a href="#map">The map</a><a href="#idea">The idea</a><a href="#prior">Prior art</a><a href="#shelf">The shelf</a><a href="#origin">Where it started</a></nav>
+  <nav><a href="#map">The map</a><a href="#idea">The idea</a><a href="#prior">Prior art</a><a href="#rule">The rule</a><a href="#shelf">The shelf</a><a href="#community">Make your own</a><a href="#origin">Where it started</a></nav>
 </div></header>
 <main id="main">
 <div class="hub-head"><div class="wrap">
@@ -294,10 +300,21 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
   <div class="devices">{prior}</div>
   <p class="dim" style="margin-top:1.5rem;font-size:.9rem">Atari Force and Swordquest are named here as inspiration only. Their names, characters and artwork belong to their owners, and none of them is used on these pages.</p>
 </div></section>
+<section id="rule"><div class="wrap prose">
+  <p class="over">The cartridge rule</p><h2>Plain carts only</h2>
+  {''.join(f"<p>{p}</p>" for p in hub['rule'])}
+</div></section>
 <section id="shelf"><div class="wrap">
   <p class="over">The shelf</p><h2>The worlds so far</h2>
   <p class="lede">{hub['shelf_line']}</p>
   <div class="shelf">{''.join(shelf)}</div>
+</div></section>
+<section id="community"><div class="wrap">
+  <p class="over">Community worlds</p><h2>Make your own</h2>
+  <p class="lede">{hub['community_intro']}</p>
+  {community}
+  <div class="buttons"><a class="btn solid" href="https://github.com/retroverse-studios/cartridge-worlds/issues/new?template=suggest-world.yml">Suggest a world</a><a class="btn" href="https://github.com/retroverse-studios/cartridge-worlds/issues?q=label%3A%22world+suggestion%22">See the suggestions</a></div>
+  <p class="dim" style="margin-top:1.2rem;font-size:.9rem">Suggestions go through a short form on GitHub, so you'll need a free GitHub account. Each one is read and approved by hand before anything is published.</p>
 </div></section>
 <section id="origin"><div class="wrap origin">
   <div class="prose"><p class="over">Where it started</p><h2>The Deep Six</h2>{origin}
@@ -318,7 +335,8 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
 def main():
     hub = json.loads((ROOT / "worlds" / "hub.json").read_text())
     worlds = [json.loads((ROOT / "worlds" / f"{s}.json").read_text()) for s in hub["order"]]
-    for w in worlds:
+    extra = [json.loads((ROOT / "worlds" / f"{s}.json").read_text()) for s in hub.get("community", [])]
+    for w in worlds + extra:
         out = ROOT / "build" / w["slug"]
         out.mkdir(parents=True, exist_ok=True)
         world_page(w, out)

@@ -48,3 +48,18 @@ Then commit here, and commit and push each changed `build/<slug>/` repo.
 Text and paintings © Michael Borck, CC BY-NC 4.0 (`LICENSE-DOCS`). Code MIT
 (`LICENSE`). An unofficial, non-commercial fan project, not affiliated with
 or endorsed by Atari, Activision or any other rights holder.
+
+## Community worlds
+
+Visitors suggest worlds through the issue form in
+`.github/ISSUE_TEMPLATE/suggest-world.yml`; each suggestion arrives labelled
+`world suggestion`. To accept one:
+
+1. Check the carts against the cartridge rule (on the hub, in
+   `worlds/hub.json`) and add the `approved` label.
+2. Write `worlds/<slug>.json` like the others, with `"community_by"` set to
+   the credit the suggester asked for, add paintings to `art-src/`, and add
+   the slug to `"community"` in `hub.json` (not `"order"`, which is the map).
+3. Build, then create the world's repo, DNS record and Pages site the same
+   way as the others: add the DNS record before turning on Pages.
+4. Close the issue with a link to the page.
