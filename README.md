@@ -43,6 +43,10 @@ Then commit here, and commit and push each changed `build/<slug>/` repo.
 | One Bad Day | `one-bad-day` | live |
 | The Cartridge Games | `cartridge-games` | live |
 
+## How it was made
+
+The worlds, the order and the rules that link the carts are Michael Borck's. The text, the paintings and the build code were developed with the help of generative AI models under his direction. The paintings were made on his own machine with an open image model, and none of them copy box art, labels or screens. He reviews, edits and approves all of it.
+
 ## Licence
 
 Text and paintings © Michael Borck, CC BY-NC 4.0 (`LICENSE-DOCS`). Code MIT
