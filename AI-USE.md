@@ -28,7 +28,7 @@ The build code uses Python and the Pillow imaging library, both written by peopl
 
 - This repo has no automated tests.
 - The pages are built on my machine and committed. I review them before they are published.
-- The designers, publishers and years come from the world files. Mistakes may remain. If you find one, or you are a rights holder or author who wants a change, please [open an issue](https://github.com/retroverse-studios/cartridge-worlds/issues).
+- The designers, publishers and years come from the world files. Mistakes may remain. If you find one, or you are a rights holder or author who wants a change, please [open an issue](https://github.com/retroverse-studios/cartridge-worlds/issues) or send a pull request.
 - World suggestions from visitors are read and approved by hand before anything is published.
 
 ## The project history
