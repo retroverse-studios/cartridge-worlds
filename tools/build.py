@@ -30,7 +30,7 @@ FOOTER = """<footer><div class="wrap">
   <p>Text © Michael Borck, CC BY-NC 4.0. Page code under the MIT licence. Atari and Atari 2600 are trademarks of Atari Interactive, Inc.</p>
 </div></footer>"""
 
-MADE = """<p>The world, the order and the rules that link the carts are Michael Borck's. The text and the paintings were developed with the help of generative AI models, working under his direction; the paintings were made on his own machine with an open image model, and none of them copy box art, labels or screens. He reviews, edits and approves all of it.</p>
+MADE = """<p>The world, the order and the rules that link the carts are Michael Borck's. The text and the paintings were developed with the help of generative AI models, working under his direction; the paintings were made on his own machine with an open image model, and none of them copy box art, labels or screens. He reviews, edits and approves all of it. <a href="https://github.com/retroverse-studios/cartridge-worlds/blob/main/AI-USE.md">How AI was used, in full</a>.</p>
 <p>The idea of reading unrelated carts as one universe comes from Atari Force, the comics that came in the box with a handful of 1982 Atari games and turned them into one story. This page only borrows the idea.</p>"""
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E"
