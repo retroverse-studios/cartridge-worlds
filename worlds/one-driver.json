@@ -150,5 +150,17 @@
   "play_notes": [
     "This world uses four kinds of controller: a joystick, a pair of paddles, the driving controller for Indy 500 and a single paddle for Night Driver. The driving controller looks like a paddle but spins all the way round, and Indy 500 needs it.",
     "The times, points and laps in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
-  ]
+  ],
+  "song": {
+    "title": "Number Nine",
+    "genre": "heartland rock road song",
+    "about": "A whole racing career, from a desert drag strip to a race that runs day and night, and then the drive home in an ordinary car with a 9 on the door.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/one-driver/number-nine.mp3",
+    "mb": 5.5,
+    "lyrics": "https://third-voice.retroverse.studio/songs/one-driver/number-nine.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#one-driver",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "A borrowed engine, desert sand, a quarter mile to run\nShift too late and the engine's gone, too early and you're done\nSix seconds in a straight line, and it settled all the rest\nThen Friday nights on the main street, and the traffic was the test\n\nNumber nine, number nine\nPainted on the door every time\nNobody knows and I won't say why\nNumber nine, and the road, and the night\n\nAn owner saw the street race and offered me a try\nSixty seconds on the oval, a real wheel, and the laps went by\nThen the team went over the ocean to the circuits over there\nBridges, oil on the corners, and the best years anywhere\n\nNumber nine, number nine\nPainted on the door every time\nNobody knows and I won't say why\nNumber nine, and the road, and the night\n\nThe last contract was a long race, through the day and through the night\nThrough the snow and through the fog, and the field still in the lights\nPass enough of them by morning or the race is through with you\nAnd that's where the career ended, the way that careers do\n\nNo crowd, no team, no finish line\nAn ordinary car with a nine on the side\nJust the white posts coming in the headlights' glow\nAnd I'm home when I say so, and on I go\n\nNumber nine, number nine\nPainted on the door every time\nNobody knows and I won't say why\nNumber nine, and the road, and the night\n\nNumber nine\nAnd the road\nAnd the night"
+  }
 }

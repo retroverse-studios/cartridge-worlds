@@ -112,5 +112,17 @@
   "play_notes": [
     "Spider Fighter's manual tells you to set both difficulty switches to A to begin. What each switch changes is described differently in different copies of the manual, so check yours.",
     "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the almanac."
-  ]
+  ],
+  "song": {
+    "title": "The Almanac",
+    "genre": "gentle folk",
+    "about": "One year on one small farm, season by season, each written down in the almanac on the kitchen shelf.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/one-year/the-almanac.mp3",
+    "mb": 5.0,
+    "lyrics": "https://third-voice.retroverse.studio/songs/one-year/the-almanac.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#one-year",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "When the blossom came in spring, the bugs came in behind\nAfter the oranges, the grapes, and the strawberries on the vine\nI kept the harvest on the trees as long as I was able\nAnd wrote it in the almanac that sits above the table\n\nWrite it in the almanac, write it down\nA good spring, and an easy summer comes around\nA bad autumn, and the winter's hard\nWrite it down, one more year on the farm\n\nIn summer at the derby, I sat one dock across the lake\nFrom the neighbour on the other, with every fish to take\nAnd the shark took half of what we hooked before we reeled it in\nFirst to ninety-nine pounds, and a year of bragging if you win\n\nWrite it in the almanac, write it down\nA good spring, and an easy summer comes around\nA bad autumn, and the winter's hard\nWrite it down, one more year on the farm\n\nWhen the harvest was all in, the county held the fair\nA biplane through the open barns, and geese up in the air\nOur barn was on the course this year, the doors were open wide\nAnd the pilot flew through every one, and the band played on outside\n\nIn winter the derby lake was ice, and the ice was breaking free\nI jumped from floe to floe and built a house of blocks for me\nAnd I was in before the cold came all the way to zero\nThe year ends in the cold, as every year does, you know\n\nWrite it in the almanac, write it down\nA good spring, and an easy summer comes around\nA bad autumn, and the winter's hard\nWrite it down, one more year on the farm\n\nWrite it down\nOne farm, one year"
+  }
 }

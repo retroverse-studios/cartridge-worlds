@@ -80,6 +80,7 @@ def world_page(w: dict, out: Path):
   <a class="brand" href="{HUB_URL}">Cartridge Worlds</a>
   <nav>
     <a href="#premise">The premise</a>
+    {'<a href="#song">The song</a>' if w.get('song') else ''}
     <a href="#chapters">The chapters</a>
     <a href="#handoffs">The hand-offs</a>
     <a href="#play">How to play</a>
@@ -97,7 +98,7 @@ def world_page(w: dict, out: Path):
       <div><b>{E(w['players'])}</b>players</div>
       <div><b>{E(w['time'])}</b>to play through</div>
     </div>
-    <div class="buttons"><a class="btn solid" href="#chapters">Read the chapters</a><a class="btn" href="#handoffs">Get the passport</a></div>
+    <div class="buttons"><a class="btn solid" href="#chapters">Read the chapters</a><a class="btn" href="#handoffs">Get the passport</a>{'<a class="btn" href="#song">Listen to the song</a>' if w.get('song') else ''}</div>
   </div>
   <img class="box" src="assets/cover.jpg" width="{cw}" height="{ch}" alt="{E(w['cover_alt'])}">
 </div></section>
@@ -109,6 +110,19 @@ def world_page(w: dict, out: Path):
   <h2>{E(w['premise_title'])}</h2>
   {prem}
   <div class="thread"><p class="over">The thread</p>{w['thread']}</div>
+</div></section>
+""")
+    # the song, from Third Voice (third-voice/tools/to_world.py writes w["song"])
+    if w.get("song"):
+        s = w["song"]
+        parts.append(f"""<section id="song"><div class="wrap prose">
+  <p class="over">The song</p>
+  <h2>{E(s['title'])}</h2>
+  <p><em>{E(s['title'])}</em>, {E(s['genre'])}. {E(s['about'])} It is a song to listen to, not music from the cartridges.</p>
+  <audio controls preload="none" src="{E(s['mp3'])}"></audio>
+  <div class="buttons"><a class="btn solid" href="{E(s['mp3'])}" download>Download the MP3 · {s['mb']} MB</a><a class="btn" href="{E(s['lyrics'])}">The lyrics</a><a class="btn" href="{E(s['album'])}">All the world songs</a></div>
+  <details><summary>The words</summary><p class="words">{E(s['words'])}</p></details>
+  <p class="dim" style="font-size:.9rem">Words and music made with generative AI models, and picked by ear by Michael Borck from three takes. <a href="{E(s['making_of'])}">How the song was made</a> · one of the songs on <a href="https://third-voice.retroverse.studio/">Third Voice</a> · CC BY-NC-SA 4.0</p>
 </div></section>
 """)
     # chapters
@@ -286,6 +300,7 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
   <p class="over">RetroVerse Studios · An unofficial fan project</p>
   <h1>Cartridge Worlds</h1>
   <p class="lede">{hub['lede']}</p>
+  <div class="buttons"><a class="btn" href="https://third-voice.retroverse.studio/worlds.html">Listen to the world songs</a></div>
 </div></div>
 <div class="map" id="map">
   <img src="assets/map.jpg" width="{mw}" height="{mh}" alt="{E(hub['map_alt'])}">

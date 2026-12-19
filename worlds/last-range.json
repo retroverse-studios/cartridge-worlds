@@ -133,5 +133,17 @@
     "Two of the chapters are modern releases sold by their makers. Casey's Gold comes from Audacity Games. Gunfight was a 2001 cartridge from XYPE, sold through AtariAge. Follow the links to their makers' pages.",
     "The Gunfight switch settings come from reading the game's published source code and haven't been checked on a cartridge. The thresholds in the hand-offs are a first draft too. If one feels unfair, change it and write your rule in the passport."
   ],
-  "made_extra": "<p>Casey's Gold and Gunfight belong to living authors. Both are credited by name here and linked to their own pages, and both have been told about this page. If either would rather be left out, the chapter will change.</p>"
+  "made_extra": "<p>Casey's Gold and Gunfight belong to living authors. Both are credited by name here and linked to their own pages, and both have been told about this page. If either would rather be left out, the chapter will change.</p>",
+  "song": {
+    "title": "The Silver Watch",
+    "genre": "cowboy ballad",
+    "about": "A silver watch bought with a drover's pay passes from hand to hand through a cattle town, a gold train and a duel, and is still ticking in a pilot's pocket fifty years on.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/last-range/the-silver-watch.mp3",
+    "mb": 4.6,
+    "lyrics": "https://third-voice.retroverse.studio/songs/last-range/the-silver-watch.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#last-range",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "We drove the herd up north one spring and they did not want to go\nI roped the strays and kept the line, and I kept it steady and slow\nWhen the drive was done they paid me, and the first thing that I bought\nWas a silver watch that ticked as loud as any drover's thought\n\nTick, tick, the silver watch\nPassed along from hand to hand\nIt kept the time when the range was wide\nAnd it's keeping time on the farmland\n\nThe drive came in to a cattle town, one bank and one wide street\nAt noon a man said the wrong thing, and two of them had to meet\nNobody died that day in town, but the whole town took a side\nAnd the watch went in a stranger's pocket on the gold train's ride\n\nTick, tick, the silver watch\nPassed along from hand to hand\nIt kept the time when the range was wide\nAnd it's keeping time on the farmland\n\nThey tell it in the saloon, the night the gold car went astray\nWith ghosts aboard and desert critters riding all the way\nAnd years on, past the edge of town, the two met once again\nThe watch laid down between them, and they settled it right then\n\nNow the trail's a county road and the barns stand in a row\nAnd a biplane takes the barns as the sun is getting low\nThe grandchild of a duellist flies through and out again\nWith the silver watch still ticking in a pocket in the wind\n\nTick, tick, the silver watch\nPassed along from hand to hand\nIt kept the time when the range was wide\nAnd it's keeping time on the farmland\n\nThe range is gone\nAnd the watch goes on"
+  }
 }

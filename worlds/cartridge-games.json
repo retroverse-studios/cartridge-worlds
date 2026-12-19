@@ -132,5 +132,17 @@
     "Video Olympics uses paddles. Every other event uses joysticks. The Decathlon plays every contestant from the left port, taking turns.",
     "Summer Games is the only cart here from Epyx, and it came out late, in 1987. If you can't find it, the games close after the hockey final.",
     "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule on the medal table."
-  ]
+  ],
+  "song": {
+    "title": "A Nation of One",
+    "genre": "stadium pop anthem",
+    "about": "One athlete for a country the listener made up, through every event of the island games, from the exhibition match to the closing ceremony.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/cartridge-games/a-nation-of-one.mp3",
+    "mb": 4.3,
+    "lyrics": "https://third-voice.retroverse.studio/songs/cartridge-games/a-nation-of-one.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#cartridge-games",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "Every four years the islands come, one athlete from each shore\nI painted up a flag myself for a country no one's heard of before\nTwo paddles and a ball to start, the first to twenty-one\nAnd the winner gets to carry in the flame beneath the sun\n\nA nation of one, I'm the team and the crowd\nI'm the flag on the pole and the anthem out loud\nSummer and winter, the same week, the same sun\nStand for the anthem, a nation of one\n\nTen events in a single day, my wrists are burning through\nThe stick is wearing out like me, and there's the high jump too\nThen the flame went up the mountain on a chairlift through the snow\nAnd every gate I miss is five more seconds on the board below\n\nA nation of one, I'm the team and the crowd\nI'm the flag on the pole and the anthem out loud\nSummer and winter, the same week, the same sun\nStand for the anthem, a nation of one\n\nThen two on two on the open rink where the mountain meets the town\nThree minutes on the clock and the loudest crowd that ever made a sound\n\nSeven more events on the very last day\nThe hurdles, the pool and the rowing away\nThen they put out the flame as the sun's going down\nAnd a country I made up is the talk of the town\n\nA nation of one, I'm the team and the crowd\nI'm the flag on the pole and the anthem out loud\nSummer and winter, the same week, the same sun\nStand for the anthem, a nation of one\n\nA nation of one\nA nation of one"
+  }
 }

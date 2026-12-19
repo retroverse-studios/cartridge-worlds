@@ -131,5 +131,17 @@
   "play_notes": [
     "In one-player Home Run, you play with the joystick in the right port. Every other chapter uses the left joystick for one player.",
     "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule on the scorecard."
-  ]
+  ],
+  "song": {
+    "title": "A Week at Halcyon Key",
+    "genre": "lounge pop",
+    "about": "One week at an island resort, one sport a day, with the front desk keeping score and the room key's brass tag on the card.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/the-resort/a-week-at-halcyon-key.mp3",
+    "mb": 5.5,
+    "lyrics": "https://third-voice.retroverse.studio/songs/the-resort/a-week-at-halcyon-key.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#the-resort",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "White hotel, a kidney pool, a list up in the hall\nA week at Halcyon Key, and the front desk keeps it all\nMonday on the morning court, the house pro by the sea\nSix games and two ahead, and the pro won't tire like me\n\nRoom twenty-six hundred, a brass tag on the key\nLeave it at the front desk at Halcyon Key\nOne event every day, the scorecard set for two\nBring a friend, it's a week for me and you\n\nTuesday on the beach diamond, the guests against the crew\nNine innings to the water, and the waiters know what to do\nWednesday it was raining, four lanes below the hall\nNobody's bowled a perfect game at Halcyon at all\n\nRoom twenty-six hundred, a brass tag on the key\nLeave it at the front desk at Halcyon Key\nOne event every day, the scorecard set for two\nBring a friend, it's a week for me and you\n\nThursday on the cliff course, nine holes along the sea\nPar is thirty-six, and the tall grass took the ball from me\nBeat it and your name goes up on the clubhouse board\nThen Friday night, the lanterns, and the lawn's the place to go\n\nFight night on the lawn, the lanterns overhead\nThe guests in dinner jackets, one round and then to bed\nTwo minutes in the ring, a knockout ends the week\nAnd in the morning hand it in, the key to Halcyon Key\n\nRoom twenty-six hundred, a brass tag on the key\nLeave it at the front desk at Halcyon Key\nOne event every day, the scorecard set for two\nBring a friend, it's a week for me and you\n\nHalcyon Key\nA week for me and you"
+  }
 }

@@ -132,5 +132,17 @@
   "play_notes": [
     "Kaboom! needs paddles. Every other chapter uses a joystick.",
     "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule on the front page."
-  ]
+  ],
+  "song": {
+    "title": "Stop the Presses",
+    "genre": "ska",
+    "about": "One Tuesday in a town where nothing happens: a crook, a bomber, a jammed highway, a lunch rush and a fire, told as the evening paper's headlines.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/one-bad-day/stop-the-presses.mp3",
+    "mb": 3.9,
+    "lyrics": "https://third-voice.retroverse.studio/songs/one-bad-day/stop-the-presses.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#one-bad-day",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "Nine in the morning and the store's barely open\nA crook's got the takings and the escalator's going\nPast the bouncing balls and the little toy planes\nCatch him on the stairs before he makes the roof again\n\nStop the presses, hold the front page\nNothing ever happens here, then it all happens today\nRead it in the Ledger, read it all the way\nIt was one bad day, one bad day\n\nMid-morning on Main Street, a bomber up high\nDropping them off of the bank roof, lit, from the sky\nThe fire brigade's busy, so it's down to me and my pails\nCatch every single one, 'cause every miss is a bucket that fails\n\nStop the presses, hold the front page\nNothing ever happens here, then it all happens today\nRead it in the Ledger, read it all the way\nIt was one bad day, one bad day\n\nMain Street's shut, so the highway's at a stop\nAnd the chickens from the feed store are running from the shop\nTen lanes to cross, and the clock's ticking down\nThen everybody's hungry, and there's one diner in town\nBurgers down the line and the orders always changing\nGet them right or the rating drops, and the rating isn't waiting\n\nEvening, and the Ledger's own building is alight\nSomebody's on the top floor and the water's running tight\nClimb and spray and get him to the ladder just in time\nAnd the whole town is singing on the front page tonight\n\nStop the presses, hold the front page\nNothing ever happens here, then it all happens today\nRead it in the Ledger, read it all the way\nIt was one bad day, one bad day\n\nOne bad day\nAnd the whole town sings\nOne bad day"
+  }
 }

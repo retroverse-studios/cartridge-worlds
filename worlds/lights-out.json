@@ -113,5 +113,17 @@
     "Night Driver uses a paddle, not a joystick. Every other chapter uses joysticks.",
     "Haunted House and Adventure also appear in The Chalice Kingdom. Here they are played for their darkness, not their story.",
     "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
-  ]
+  ],
+  "song": {
+    "title": "One Small Light",
+    "genre": "dark synth ballad",
+    "about": "The night of the blackout: a dark road, an old house, the catacombs under a castle and a house of children playing hide and seek, with one small light that is never enough.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/lights-out/one-small-light.mp3",
+    "mb": 5.4,
+    "lyrics": "https://third-voice.retroverse.studio/songs/lights-out/one-small-light.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#lights-out",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "The town went dark behind me, every window, every street\nJust the white posts in my headlights and the hum beneath my feet\nThe car gave out below a hill where an old house stood alone\nI went in with a box of matches, and I went in on my own\n\nOne small light, and it's never enough\nA match, a lamp, a square of light\nHold it close in the middle of the night\nOne small light, and it's never enough\n\nInside, all you could see of me was two eyes in the black\nI struck a match, a little circle, and the dark came right back\nAnd something else was in that house that didn't need a light\nI found a stair beneath the cellar going down into the night\n\nOne small light, and it's never enough\nA match, a lamp, a square of light\nHold it close in the middle of the night\nOne small light, and it's never enough\n\nIt came out under a castle, in the catacombs below\nMy light was just a little square that showed a step or so\nI found what they had hidden there and climbed toward the air\nAnd followed someone laughing up a long and narrow stair\n\nThen I came up in a house of children, wide awake at three\nPlaying hide and seek in the blackout, the best night there could be\nNobody's scared up here\nNobody's scared at all\n\nOne small light, and it's never enough\nA match, a lamp, a square of light\nHold it close in the middle of the night\nOne small light, and it's never enough\n\nTurn the lights off\nOne small light"
+  }
 }

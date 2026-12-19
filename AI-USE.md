@@ -16,6 +16,10 @@ Cartridge Worlds is a set of fan pages at <https://worlds.retroverse.studio/>. E
 
 The worlds, the order of the carts and the rules that link one cart to the next are mine. I directed the work, and I review, edit and approve all of it. I am a long-time watcher of the scene, not a 2600 expert.
 
+## The songs
+
+Each world's page has a song, which is also on the Cartridge Worlds album of [Third Voice](https://third-voice.retroverse.studio/worlds.html). Generative AI models wrote its words, from the world's own page and naming none of its carts, makers or characters, and made its music and singing. Michael Borck picked each one by ear from three takes. The MP3s are kept in the Third Voice repository, and the world pages play them from there. [How the songs were made](https://third-voice.retroverse.studio/making-of.html) is told in that project.
+
 ## What AI did not make
 
 The cartridges. Every game named here was made by other people, and nothing in this repo changes, hosts or distributes one. Each chapter names its cart's designer, publisher and year, and links to Wikipedia, AtariAge or the author's own page. The twelve worlds have 54 chapters between them. The carts come from Atari, Activision, Imagic, Epyx and U.S. Games, and two are by people still making 2600 games: *Casey's Gold* by Dan Kitchen (Audacity Games) and *Gunfight* by Manuel Rotschkar (XYPE).
@@ -33,4 +37,4 @@ The build code uses Python and the Pillow imaging library, both written by peopl
 
 ## The project history
 
-All seven commits so far carry a co-author line that names the model which helped. A co-author line marks a commit, not each change inside it. Treat the whole of Cartridge Worlds as made with AI help.
+All 10 commits so far carry a co-author line that names the model which helped. A co-author line marks a commit, not each change inside it. Treat the whole of Cartridge Worlds as made with AI help.

@@ -132,5 +132,17 @@
   "play_notes": [
     "Star Raiders needs the Video Touch Pad, the keypad that came in its box, in the right port, with a joystick in the left. Without one, play the war with a friend reading the map, or skip ahead to Solaris.",
     "The thresholds in the hand-offs are a first draft and haven't been played through yet. If one feels unfair, change it and write your rule in the passport."
-  ]
+  ],
+  "song": {
+    "title": "Sail On, Little Ark",
+    "genre": "space rock sea shanty",
+    "about": "A city under the sea falls, one small ship gets out, and the song follows it the long way home to the one planet that blinks on the map.",
+    "version": 1,
+    "mp3": "https://third-voice.retroverse.studio/songs/ark-cycle/sail-on-little-ark.mp3",
+    "mb": 4.1,
+    "lyrics": "https://third-voice.retroverse.studio/songs/ark-cycle/sail-on-little-ark.txt",
+    "album": "https://third-voice.retroverse.studio/worlds.html#ark-cycle",
+    "making_of": "https://third-voice.retroverse.studio/making-of.html",
+    "words": "Seven towers on the sea floor and three guns on the wall\nThe ships came over every night, and faster every call\nWe knew we couldn't save her, so we held her while we could\nAnd when the last tower went under, one small ship got clear of the flood\n\nSail on, little ark, sail on\nThe sea is behind us, the city is gone\nTwo of everything living and the fuel running low\nSail on, little ark, it's the long way home\n\nFrom world to world we gathered them, two of every kind\nThe rocks came in from all four sides, we left the rest behind\nWe set down on a world of ice, the tanks were running dry\nAnd demons came on burning wings and split across the sky\n\nSail on, little ark, sail on\nThe sea is behind us, the city is gone\nTwo of everything living and the fuel running low\nSail on, little ark, it's the long way home\n\nPast the ice the stars were burning, a fleet in every zone\nWe charted it and warped and fought, a long way from our own\nAnd at the end they gave us a rank and pointed to the dark\nWhere one world blinks upon the map, a harbour for an ark\n\nEvery city falls, every tank runs dry\nEvery war comes back however hard you fly\nBut somewhere on the map there's a light that's blinking slow\nThe one place in the galaxy with somewhere left to go\n\nSail on, little ark, sail on\nThe sea is behind us, the city is gone\nTwo of everything living and the fuel running low\nSail on, little ark, it's the long way home\n\nSail on, little ark\nSomewhere to arrive\nSail on"
+  }
 }
