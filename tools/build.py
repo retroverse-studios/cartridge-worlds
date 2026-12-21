@@ -288,7 +288,16 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
     intro = "".join(f"<p>{p}</p>" for p in hub["intro"])
     origin = "".join(f"<p>{p}</p>" for p in hub["origin"])
     prior = "".join(f'<div><p class="over">{E(d["n"])}</p><h3><a href="{E(d["link"])}">{E(d["title"])}</a></h3><p>{d["text"]}</p></div>' for d in hub["prior"])
-    parts = [head("Cartridge Worlds", hub["description"], "#f0a040", HUB_URL, "assets/map.jpg"),
+    # The trailer's files are copied to site/trailer/ by Trailerwright (python3 tools/place.py cartridge-worlds there).
+    # The button plays it in the map's place.
+    t = hub.get("trailer")
+    watch = (f'<a class="btn solid" data-trailer data-captions="trailer/{t["name"]}.vtt" href="trailer/{t["name"]}.mp4" '
+             f'data-poster="trailer/{t["name"]}.jpg" data-made="{E(t["made"])}" aria-label="Watch the Cartridge Worlds trailer, {t["seconds"]} seconds">'
+             f'Watch the trailer <span class="rv-time">0:{t["seconds"]}</span></a>') if t else ""
+    top = head("Cartridge Worlds", hub["description"], "#f0a040", HUB_URL, "assets/map.jpg")
+    if t:
+        top = top.replace("</head>", '<link rel="stylesheet" href="trailer/player.css">\n<script src="trailer/player.js" defer></script>\n</head>', 1)
+    parts = [top,
              '<body style="--accent:#f0a040">',
              f"""<a class="skip" href="#main">Skip to the page</a>
 <header class="bar"><div class="wrap">
@@ -300,9 +309,9 @@ def hub_page(hub: dict, worlds: list[dict], out: Path):
   <p class="over">RetroVerse Studios · An unofficial fan project</p>
   <h1>Cartridge Worlds</h1>
   <p class="lede">{hub['lede']}</p>
-  <div class="buttons"><a class="btn" href="https://third-voice.retroverse.studio/worlds.html">Listen to the world songs</a></div>
+  <div class="buttons">{watch}<a class="btn" href="https://third-voice.retroverse.studio/worlds.html">Listen to the world songs</a></div>
 </div></div>
-<div class="map" id="map">
+<div class="map" id="map"{" data-trailer-stage" if t else ""}>
   <img src="assets/map.jpg" width="{mw}" height="{mh}" alt="{E(hub['map_alt'])}">
   {''.join(spots)}
 </div>

@@ -11,6 +11,7 @@ Cartridge Worlds is a set of fan pages at <https://worlds.retroverse.studio/>. E
 - Helped write the text: the stories, chapter blurbs and hand-off rules in [`worlds/`](worlds/), the words on the hub, and the README.
 - Made the paintings in [`art-src/`](art-src/). They came from an open image model run on my own machine. The prompts and seeds are kept beside them, and [`art-src/README.md`](art-src/README.md) says how they were made and where a painting did not follow its prompt. None of them copy box art, labels, manuals or screens.
 - Wrote the build code: [`tools/build.py`](tools/build.py), which writes the pages, [`tools/map.py`](tools/map.py), which puts the hub map together from the aerial paintings, and the stylesheet.
+- Made the trailer on the hub, with [Trailerwright](https://github.com/retroverse-studios/trailerwright): wrote its words, and made its music and narration. Its pictures are the paintings above; a program put the shelf of plain cartridges and the map together from them. It shows no game footage and names no game.
 
 ## What I did
 

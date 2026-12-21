@@ -76,5 +76,10 @@
     "Any year is fine, homebrew included, as long as the cart follows the rule and its maker is credited and linked."
   ],
   "community": [],
-  "community_intro": "You have a shelf too. Put three to six carts in an order that tells a story, and suggest it as a world. Approved suggestions get a page of their own, with original paintings, credited to you."
+  "community_intro": "You have a shelf too. Put three to six carts in an order that tells a story, and suggest it as a world. Approved suggestions get a page of their own, with original paintings, credited to you.",
+  "trailer": {
+    "name": "cartridge-worlds",
+    "seconds": 52,
+    "made": "There is no game footage in it. The paintings, music and voice were made with generative AI models."
+  }
 }
